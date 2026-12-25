@@ -29,7 +29,7 @@ def classification_metrics(y_true: np.ndarray, y_pred: np.ndarray) -> dict[str, 
 
 def per_class_metrics(y_true: np.ndarray, y_pred: np.ndarray) -> pd.DataFrame:
     precision, recall, f1, support = precision_recall_fscore_support(
-        y_true, y_pred, labels=ACTIVITY_CODES, zero_division=0
+        y_true, y_pred, labels=ACTIVITY_CODES, average=None, zero_division=0
     )
     return pd.DataFrame(
         {

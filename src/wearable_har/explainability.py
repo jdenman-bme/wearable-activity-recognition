@@ -91,10 +91,10 @@ def tree_shap(pipeline: Pipeline, X: pd.DataFrame) -> tuple[np.ndarray, pd.DataF
     """
     import shap  # slow to import, so only when needed
 
-    inputs = X
+    names, data = X.columns, X
     for _, step in pipeline.steps[:-1]:
-        names = step.get_feature_names_out(inputs.columns)
-        inputs = pd.DataFrame(step.transform(inputs), columns=names, index=X.index)
+        names, data = step.get_feature_names_out(names), np.asarray(step.transform(data))
+    inputs = pd.DataFrame(np.asarray(data), columns=names, index=X.index)
     model = pipeline.steps[-1][1]
     explainer = shap.TreeExplainer(model)
     raw = explainer.shap_values(inputs.to_numpy(), check_additivity=False)

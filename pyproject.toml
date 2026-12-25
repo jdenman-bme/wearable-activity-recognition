@@ -15,7 +15,7 @@ dependencies = [
     "numpy>=2.0",
     "pandas>=2.2.2",
     "scipy>=1.13",
-    "scikit-learn>=1.5",
+    "scikit-learn>=1.5,<1.14",
     "joblib>=1.4",
     "matplotlib>=3.9",
     "shap>=0.46",
@@ -31,6 +31,10 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+filterwarnings = [
+    # LogisticRegression(C=...) is renamed in scikit-learn 1.10 and removed in 1.14.
+    "ignore:'C' was deprecated:FutureWarning",
+]
 
 [tool.ruff]
 line-length = 100
