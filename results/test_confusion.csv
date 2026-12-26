@@ -1,0 +1,7 @@
+true activity,Walking,Walking upstairs,Walking downstairs,Sitting,Standing,Lying down
+Walking,495,0,1,0,0,0
+Walking upstairs,16,453,2,0,0,0
+Walking downstairs,6,15,399,0,0,0
+Sitting,0,2,0,436,53,0
+Standing,0,0,0,18,514,0
+Lying down,0,0,0,0,0,537

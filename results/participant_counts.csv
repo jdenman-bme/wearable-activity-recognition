@@ -1,0 +1,181 @@
+participant,partition,activity,windows
+1,train,Lying down,50
+1,train,Sitting,47
+1,train,Standing,53
+1,train,Walking,95
+1,train,Walking downstairs,49
+1,train,Walking upstairs,53
+2,test,Lying down,48
+2,test,Sitting,46
+2,test,Standing,54
+2,test,Walking,59
+2,test,Walking downstairs,47
+2,test,Walking upstairs,48
+3,train,Lying down,62
+3,train,Sitting,52
+3,train,Standing,61
+3,train,Walking,58
+3,train,Walking downstairs,49
+3,train,Walking upstairs,59
+4,test,Lying down,54
+4,test,Sitting,50
+4,test,Standing,56
+4,test,Walking,60
+4,test,Walking downstairs,45
+4,test,Walking upstairs,52
+5,train,Lying down,52
+5,train,Sitting,44
+5,train,Standing,56
+5,train,Walking,56
+5,train,Walking downstairs,47
+5,train,Walking upstairs,47
+6,train,Lying down,57
+6,train,Sitting,55
+6,train,Standing,57
+6,train,Walking,57
+6,train,Walking downstairs,48
+6,train,Walking upstairs,51
+7,train,Lying down,52
+7,train,Sitting,48
+7,train,Standing,53
+7,train,Walking,57
+7,train,Walking downstairs,47
+7,train,Walking upstairs,51
+8,train,Lying down,54
+8,train,Sitting,46
+8,train,Standing,54
+8,train,Walking,48
+8,train,Walking downstairs,38
+8,train,Walking upstairs,41
+9,test,Lying down,50
+9,test,Sitting,50
+9,test,Standing,45
+9,test,Walking,52
+9,test,Walking downstairs,42
+9,test,Walking upstairs,49
+10,test,Lying down,58
+10,test,Sitting,54
+10,test,Standing,44
+10,test,Walking,53
+10,test,Walking downstairs,38
+10,test,Walking upstairs,47
+11,train,Lying down,57
+11,train,Sitting,53
+11,train,Standing,47
+11,train,Walking,59
+11,train,Walking downstairs,46
+11,train,Walking upstairs,54
+12,test,Lying down,60
+12,test,Sitting,51
+12,test,Standing,61
+12,test,Walking,50
+12,test,Walking downstairs,46
+12,test,Walking upstairs,52
+13,test,Lying down,62
+13,test,Sitting,49
+13,test,Standing,57
+13,test,Walking,57
+13,test,Walking downstairs,47
+13,test,Walking upstairs,55
+14,train,Lying down,51
+14,train,Sitting,54
+14,train,Standing,60
+14,train,Walking,59
+14,train,Walking downstairs,45
+14,train,Walking upstairs,54
+15,train,Lying down,72
+15,train,Sitting,59
+15,train,Standing,53
+15,train,Walking,54
+15,train,Walking downstairs,42
+15,train,Walking upstairs,48
+16,train,Lying down,70
+16,train,Sitting,69
+16,train,Standing,78
+16,train,Walking,51
+16,train,Walking downstairs,47
+16,train,Walking upstairs,51
+17,train,Lying down,71
+17,train,Sitting,64
+17,train,Standing,78
+17,train,Walking,61
+17,train,Walking downstairs,46
+17,train,Walking upstairs,48
+18,test,Lying down,65
+18,test,Sitting,57
+18,test,Standing,73
+18,test,Walking,56
+18,test,Walking downstairs,55
+18,test,Walking upstairs,58
+19,train,Lying down,83
+19,train,Sitting,73
+19,train,Standing,73
+19,train,Walking,52
+19,train,Walking downstairs,39
+19,train,Walking upstairs,40
+20,test,Lying down,68
+20,test,Sitting,66
+20,test,Standing,73
+20,test,Walking,51
+20,test,Walking downstairs,45
+20,test,Walking upstairs,51
+21,train,Lying down,90
+21,train,Sitting,85
+21,train,Standing,89
+21,train,Walking,52
+21,train,Walking downstairs,45
+21,train,Walking upstairs,47
+22,train,Lying down,72
+22,train,Sitting,62
+22,train,Standing,63
+22,train,Walking,46
+22,train,Walking downstairs,36
+22,train,Walking upstairs,42
+23,train,Lying down,72
+23,train,Sitting,68
+23,train,Standing,68
+23,train,Walking,59
+23,train,Walking downstairs,54
+23,train,Walking upstairs,51
+24,test,Lying down,72
+24,test,Sitting,68
+24,test,Standing,69
+24,test,Walking,58
+24,test,Walking downstairs,55
+24,test,Walking upstairs,59
+25,train,Lying down,73
+25,train,Sitting,65
+25,train,Standing,74
+25,train,Walking,74
+25,train,Walking downstairs,58
+25,train,Walking upstairs,65
+26,train,Lying down,76
+26,train,Sitting,78
+26,train,Standing,74
+26,train,Walking,59
+26,train,Walking downstairs,50
+26,train,Walking upstairs,55
+27,train,Lying down,74
+27,train,Sitting,70
+27,train,Standing,80
+27,train,Walking,57
+27,train,Walking downstairs,44
+27,train,Walking upstairs,51
+28,train,Lying down,80
+28,train,Sitting,72
+28,train,Standing,79
+28,train,Walking,54
+28,train,Walking downstairs,46
+28,train,Walking upstairs,51
+29,train,Lying down,69
+29,train,Sitting,60
+29,train,Standing,65
+29,train,Walking,53
+29,train,Walking downstairs,48
+29,train,Walking upstairs,49
+30,train,Lying down,70
+30,train,Sitting,62
+30,train,Standing,59
+30,train,Walking,65
+30,train,Walking downstairs,62
+30,train,Walking upstairs,65

@@ -1,0 +1,20 @@
+{
+  "config": "supplied",
+  "model": "svm",
+  "accuracy": 0.9674244994910078,
+  "balanced_accuracy": 0.9582756299385826,
+  "precision": 0.9774590163934426,
+  "sensitivity_recall": 0.9280155642023347,
+  "specificity": 0.9885356956748307,
+  "f1": 0.9520958083832335,
+  "roc_auc": 0.9954129603007403,
+  "average_precision": 0.9925232149260597,
+  "true_negative": 1897,
+  "false_positive": 22,
+  "false_negative": 74,
+  "true_positive": 954,
+  "accuracy_ci": [
+    0.9365685386656291,
+    0.9886622233090128
+  ]
+}

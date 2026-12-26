@@ -1,0 +1,12 @@
+{
+  "config": "supplied",
+  "model": "svm",
+  "label": "Support vector machine",
+  "params": {
+    "C": 0.1,
+    "kernel": "linear"
+  },
+  "selection_metric": "macro_f1",
+  "cv_macro_f1_mean": 0.9370381800315247,
+  "cv_macro_f1_std": 0.03935835389906643
+}

@@ -1,0 +1,37 @@
+true activity,Walking,Walking upstairs,Walking downstairs,Sitting,Standing,Lying down,config,modality
+Walking,478,14,4,0,0,0,supplied,accelerometer
+Walking upstairs,49,419,3,0,0,0,supplied,accelerometer
+Walking downstairs,15,27,378,0,0,0,supplied,accelerometer
+Sitting,0,1,0,390,100,0,supplied,accelerometer
+Standing,0,0,0,64,468,0,supplied,accelerometer
+Lying down,0,0,0,0,0,537,supplied,accelerometer
+Walking,422,7,67,0,0,0,supplied,gyroscope
+Walking upstairs,27,424,20,0,0,0,supplied,gyroscope
+Walking downstairs,45,11,364,0,0,0,supplied,gyroscope
+Sitting,0,1,0,374,51,65,supplied,gyroscope
+Standing,1,2,1,39,425,64,supplied,gyroscope
+Lying down,0,1,0,114,37,385,supplied,gyroscope
+Walking,495,0,1,0,0,0,supplied,combined
+Walking upstairs,16,453,2,0,0,0,supplied,combined
+Walking downstairs,6,15,399,0,0,0,supplied,combined
+Sitting,0,2,0,436,53,0,supplied,combined
+Standing,0,0,0,18,514,0,supplied,combined
+Lying down,0,0,0,0,0,537,supplied,combined
+Walking,479,7,10,0,0,0,extracted,accelerometer
+Walking upstairs,70,397,4,0,0,0,extracted,accelerometer
+Walking downstairs,18,25,377,0,0,0,extracted,accelerometer
+Sitting,1,1,0,396,93,0,extracted,accelerometer
+Standing,0,0,0,91,441,0,extracted,accelerometer
+Lying down,0,0,0,0,0,537,extracted,accelerometer
+Walking,405,8,83,0,0,0,extracted,gyroscope
+Walking upstairs,1,447,23,0,0,0,extracted,gyroscope
+Walking downstairs,54,27,339,0,0,0,extracted,gyroscope
+Sitting,0,1,0,379,74,37,extracted,gyroscope
+Standing,0,2,0,27,463,40,extracted,gyroscope
+Lying down,0,0,0,124,60,353,extracted,gyroscope
+Walking,492,0,4,0,0,0,extracted,combined
+Walking upstairs,45,424,2,0,0,0,extracted,combined
+Walking downstairs,9,18,393,0,0,0,extracted,combined
+Sitting,1,1,0,403,86,0,extracted,combined
+Standing,0,0,0,42,490,0,extracted,combined
+Lying down,0,0,0,0,0,537,extracted,combined

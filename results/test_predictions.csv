@@ -1,0 +1,2948 @@
+window,participant,actual,predicted
+0,2,Standing,Standing
+1,2,Standing,Standing
+2,2,Standing,Standing
+3,2,Standing,Standing
+4,2,Standing,Standing
+5,2,Standing,Standing
+6,2,Standing,Standing
+7,2,Standing,Standing
+8,2,Standing,Standing
+9,2,Standing,Standing
+10,2,Standing,Standing
+11,2,Standing,Standing
+12,2,Standing,Standing
+13,2,Standing,Standing
+14,2,Standing,Standing
+15,2,Standing,Standing
+16,2,Standing,Standing
+17,2,Standing,Standing
+18,2,Standing,Standing
+19,2,Standing,Standing
+20,2,Standing,Standing
+21,2,Standing,Standing
+22,2,Standing,Standing
+23,2,Standing,Standing
+24,2,Standing,Standing
+25,2,Standing,Standing
+26,2,Standing,Standing
+27,2,Standing,Standing
+28,2,Standing,Standing
+29,2,Standing,Standing
+30,2,Standing,Standing
+31,2,Sitting,Sitting
+32,2,Sitting,Sitting
+33,2,Sitting,Sitting
+34,2,Sitting,Sitting
+35,2,Sitting,Sitting
+36,2,Sitting,Sitting
+37,2,Sitting,Sitting
+38,2,Sitting,Sitting
+39,2,Sitting,Sitting
+40,2,Sitting,Sitting
+41,2,Sitting,Sitting
+42,2,Sitting,Standing
+43,2,Sitting,Standing
+44,2,Sitting,Sitting
+45,2,Sitting,Sitting
+46,2,Sitting,Sitting
+47,2,Sitting,Sitting
+48,2,Sitting,Sitting
+49,2,Sitting,Sitting
+50,2,Sitting,Standing
+51,2,Sitting,Sitting
+52,2,Sitting,Sitting
+53,2,Sitting,Sitting
+54,2,Sitting,Sitting
+55,2,Lying down,Lying down
+56,2,Lying down,Lying down
+57,2,Lying down,Lying down
+58,2,Lying down,Lying down
+59,2,Lying down,Lying down
+60,2,Lying down,Lying down
+61,2,Lying down,Lying down
+62,2,Lying down,Lying down
+63,2,Lying down,Lying down
+64,2,Lying down,Lying down
+65,2,Lying down,Lying down
+66,2,Lying down,Lying down
+67,2,Lying down,Lying down
+68,2,Lying down,Lying down
+69,2,Lying down,Lying down
+70,2,Lying down,Lying down
+71,2,Lying down,Lying down
+72,2,Lying down,Lying down
+73,2,Lying down,Lying down
+74,2,Lying down,Lying down
+75,2,Lying down,Lying down
+76,2,Lying down,Lying down
+77,2,Lying down,Lying down
+78,2,Lying down,Lying down
+79,2,Walking,Walking
+80,2,Walking,Walking
+81,2,Walking,Walking
+82,2,Walking,Walking
+83,2,Walking,Walking
+84,2,Walking,Walking
+85,2,Walking,Walking
+86,2,Walking,Walking
+87,2,Walking,Walking
+88,2,Walking,Walking
+89,2,Walking,Walking
+90,2,Walking,Walking
+91,2,Walking,Walking
+92,2,Walking,Walking
+93,2,Walking,Walking
+94,2,Walking,Walking
+95,2,Walking,Walking
+96,2,Walking,Walking
+97,2,Walking,Walking
+98,2,Walking,Walking
+99,2,Walking,Walking
+100,2,Walking,Walking
+101,2,Walking,Walking
+102,2,Walking,Walking
+103,2,Walking,Walking
+104,2,Walking,Walking
+105,2,Walking,Walking
+106,2,Walking,Walking
+107,2,Walking,Walking
+108,2,Walking,Walking
+109,2,Walking downstairs,Walking downstairs
+110,2,Walking downstairs,Walking downstairs
+111,2,Walking downstairs,Walking downstairs
+112,2,Walking downstairs,Walking downstairs
+113,2,Walking downstairs,Walking downstairs
+114,2,Walking downstairs,Walking downstairs
+115,2,Walking downstairs,Walking downstairs
+116,2,Walking downstairs,Walking downstairs
+117,2,Walking downstairs,Walking downstairs
+118,2,Walking downstairs,Walking downstairs
+119,2,Walking downstairs,Walking downstairs
+120,2,Walking downstairs,Walking downstairs
+121,2,Walking downstairs,Walking downstairs
+122,2,Walking downstairs,Walking downstairs
+123,2,Walking downstairs,Walking downstairs
+124,2,Walking downstairs,Walking downstairs
+125,2,Walking downstairs,Walking downstairs
+126,2,Walking downstairs,Walking downstairs
+127,2,Walking downstairs,Walking downstairs
+128,2,Walking downstairs,Walking downstairs
+129,2,Walking downstairs,Walking downstairs
+130,2,Walking downstairs,Walking downstairs
+131,2,Walking downstairs,Walking downstairs
+132,2,Walking downstairs,Walking downstairs
+133,2,Walking upstairs,Walking upstairs
+134,2,Walking upstairs,Walking upstairs
+135,2,Walking upstairs,Walking upstairs
+136,2,Walking upstairs,Walking upstairs
+137,2,Walking upstairs,Walking upstairs
+138,2,Walking upstairs,Walking upstairs
+139,2,Walking upstairs,Walking upstairs
+140,2,Walking upstairs,Walking upstairs
+141,2,Walking upstairs,Walking upstairs
+142,2,Walking upstairs,Walking upstairs
+143,2,Walking upstairs,Walking upstairs
+144,2,Walking upstairs,Walking upstairs
+145,2,Walking upstairs,Walking upstairs
+146,2,Walking upstairs,Walking upstairs
+147,2,Walking upstairs,Walking upstairs
+148,2,Walking upstairs,Walking upstairs
+149,2,Walking upstairs,Walking upstairs
+150,2,Walking upstairs,Walking upstairs
+151,2,Walking upstairs,Walking upstairs
+152,2,Walking upstairs,Walking upstairs
+153,2,Walking upstairs,Walking upstairs
+154,2,Walking upstairs,Walking upstairs
+155,2,Walking upstairs,Walking upstairs
+156,2,Walking upstairs,Walking upstairs
+157,2,Walking upstairs,Walking upstairs
+158,2,Standing,Standing
+159,2,Standing,Standing
+160,2,Standing,Standing
+161,2,Standing,Standing
+162,2,Standing,Standing
+163,2,Standing,Standing
+164,2,Standing,Standing
+165,2,Standing,Standing
+166,2,Standing,Standing
+167,2,Standing,Standing
+168,2,Standing,Standing
+169,2,Standing,Standing
+170,2,Standing,Standing
+171,2,Standing,Standing
+172,2,Standing,Standing
+173,2,Standing,Standing
+174,2,Standing,Standing
+175,2,Standing,Standing
+176,2,Standing,Standing
+177,2,Standing,Standing
+178,2,Standing,Standing
+179,2,Standing,Standing
+180,2,Standing,Standing
+181,2,Sitting,Sitting
+182,2,Sitting,Standing
+183,2,Sitting,Sitting
+184,2,Sitting,Sitting
+185,2,Sitting,Sitting
+186,2,Sitting,Sitting
+187,2,Sitting,Sitting
+188,2,Sitting,Sitting
+189,2,Sitting,Sitting
+190,2,Sitting,Sitting
+191,2,Sitting,Sitting
+192,2,Sitting,Sitting
+193,2,Sitting,Sitting
+194,2,Sitting,Sitting
+195,2,Sitting,Sitting
+196,2,Sitting,Sitting
+197,2,Sitting,Sitting
+198,2,Sitting,Sitting
+199,2,Sitting,Sitting
+200,2,Sitting,Sitting
+201,2,Sitting,Sitting
+202,2,Sitting,Sitting
+203,2,Lying down,Lying down
+204,2,Lying down,Lying down
+205,2,Lying down,Lying down
+206,2,Lying down,Lying down
+207,2,Lying down,Lying down
+208,2,Lying down,Lying down
+209,2,Lying down,Lying down
+210,2,Lying down,Lying down
+211,2,Lying down,Lying down
+212,2,Lying down,Lying down
+213,2,Lying down,Lying down
+214,2,Lying down,Lying down
+215,2,Lying down,Lying down
+216,2,Lying down,Lying down
+217,2,Lying down,Lying down
+218,2,Lying down,Lying down
+219,2,Lying down,Lying down
+220,2,Lying down,Lying down
+221,2,Lying down,Lying down
+222,2,Lying down,Lying down
+223,2,Lying down,Lying down
+224,2,Lying down,Lying down
+225,2,Lying down,Lying down
+226,2,Lying down,Lying down
+227,2,Walking,Walking
+228,2,Walking,Walking
+229,2,Walking,Walking
+230,2,Walking,Walking
+231,2,Walking,Walking
+232,2,Walking,Walking
+233,2,Walking,Walking
+234,2,Walking,Walking
+235,2,Walking,Walking
+236,2,Walking,Walking
+237,2,Walking,Walking
+238,2,Walking,Walking
+239,2,Walking,Walking
+240,2,Walking,Walking
+241,2,Walking,Walking
+242,2,Walking,Walking
+243,2,Walking,Walking
+244,2,Walking,Walking
+245,2,Walking,Walking
+246,2,Walking,Walking
+247,2,Walking,Walking
+248,2,Walking,Walking
+249,2,Walking,Walking
+250,2,Walking,Walking
+251,2,Walking,Walking
+252,2,Walking,Walking
+253,2,Walking,Walking
+254,2,Walking,Walking
+255,2,Walking,Walking
+256,2,Walking downstairs,Walking downstairs
+257,2,Walking downstairs,Walking downstairs
+258,2,Walking downstairs,Walking downstairs
+259,2,Walking downstairs,Walking downstairs
+260,2,Walking downstairs,Walking downstairs
+261,2,Walking downstairs,Walking downstairs
+262,2,Walking downstairs,Walking downstairs
+263,2,Walking downstairs,Walking downstairs
+264,2,Walking downstairs,Walking downstairs
+265,2,Walking downstairs,Walking downstairs
+266,2,Walking downstairs,Walking downstairs
+267,2,Walking downstairs,Walking downstairs
+268,2,Walking downstairs,Walking downstairs
+269,2,Walking downstairs,Walking downstairs
+270,2,Walking downstairs,Walking downstairs
+271,2,Walking downstairs,Walking downstairs
+272,2,Walking downstairs,Walking downstairs
+273,2,Walking downstairs,Walking downstairs
+274,2,Walking downstairs,Walking downstairs
+275,2,Walking downstairs,Walking downstairs
+276,2,Walking downstairs,Walking downstairs
+277,2,Walking downstairs,Walking downstairs
+278,2,Walking downstairs,Walking downstairs
+279,2,Walking upstairs,Walking upstairs
+280,2,Walking upstairs,Walking upstairs
+281,2,Walking upstairs,Walking upstairs
+282,2,Walking upstairs,Walking upstairs
+283,2,Walking upstairs,Walking upstairs
+284,2,Walking upstairs,Walking upstairs
+285,2,Walking upstairs,Walking upstairs
+286,2,Walking upstairs,Walking upstairs
+287,2,Walking upstairs,Walking upstairs
+288,2,Walking upstairs,Walking upstairs
+289,2,Walking upstairs,Walking upstairs
+290,2,Walking upstairs,Walking upstairs
+291,2,Walking upstairs,Walking upstairs
+292,2,Walking upstairs,Walking upstairs
+293,2,Walking upstairs,Walking upstairs
+294,2,Walking upstairs,Walking upstairs
+295,2,Walking upstairs,Walking upstairs
+296,2,Walking upstairs,Walking upstairs
+297,2,Walking upstairs,Walking upstairs
+298,2,Walking upstairs,Walking upstairs
+299,2,Walking upstairs,Walking upstairs
+300,2,Walking upstairs,Walking upstairs
+301,2,Walking upstairs,Walking upstairs
+302,4,Standing,Standing
+303,4,Standing,Standing
+304,4,Standing,Standing
+305,4,Standing,Standing
+306,4,Standing,Standing
+307,4,Standing,Standing
+308,4,Standing,Standing
+309,4,Standing,Standing
+310,4,Standing,Standing
+311,4,Standing,Standing
+312,4,Standing,Standing
+313,4,Standing,Sitting
+314,4,Standing,Standing
+315,4,Standing,Standing
+316,4,Standing,Standing
+317,4,Standing,Standing
+318,4,Standing,Standing
+319,4,Standing,Standing
+320,4,Standing,Standing
+321,4,Standing,Standing
+322,4,Standing,Standing
+323,4,Standing,Standing
+324,4,Standing,Standing
+325,4,Standing,Standing
+326,4,Standing,Standing
+327,4,Standing,Standing
+328,4,Standing,Standing
+329,4,Standing,Standing
+330,4,Sitting,Sitting
+331,4,Sitting,Sitting
+332,4,Sitting,Sitting
+333,4,Sitting,Sitting
+334,4,Sitting,Sitting
+335,4,Sitting,Sitting
+336,4,Sitting,Sitting
+337,4,Sitting,Sitting
+338,4,Sitting,Sitting
+339,4,Sitting,Sitting
+340,4,Sitting,Sitting
+341,4,Sitting,Sitting
+342,4,Sitting,Sitting
+343,4,Sitting,Sitting
+344,4,Sitting,Sitting
+345,4,Sitting,Sitting
+346,4,Sitting,Sitting
+347,4,Sitting,Sitting
+348,4,Sitting,Sitting
+349,4,Sitting,Sitting
+350,4,Sitting,Sitting
+351,4,Sitting,Sitting
+352,4,Sitting,Sitting
+353,4,Sitting,Sitting
+354,4,Lying down,Lying down
+355,4,Lying down,Lying down
+356,4,Lying down,Lying down
+357,4,Lying down,Lying down
+358,4,Lying down,Lying down
+359,4,Lying down,Lying down
+360,4,Lying down,Lying down
+361,4,Lying down,Lying down
+362,4,Lying down,Lying down
+363,4,Lying down,Lying down
+364,4,Lying down,Lying down
+365,4,Lying down,Lying down
+366,4,Lying down,Lying down
+367,4,Lying down,Lying down
+368,4,Lying down,Lying down
+369,4,Lying down,Lying down
+370,4,Lying down,Lying down
+371,4,Lying down,Lying down
+372,4,Lying down,Lying down
+373,4,Lying down,Lying down
+374,4,Lying down,Lying down
+375,4,Lying down,Lying down
+376,4,Lying down,Lying down
+377,4,Lying down,Lying down
+378,4,Lying down,Lying down
+379,4,Lying down,Lying down
+380,4,Lying down,Lying down
+381,4,Lying down,Lying down
+382,4,Lying down,Lying down
+383,4,Lying down,Lying down
+384,4,Walking,Walking
+385,4,Walking,Walking
+386,4,Walking,Walking
+387,4,Walking,Walking
+388,4,Walking,Walking
+389,4,Walking,Walking
+390,4,Walking,Walking
+391,4,Walking,Walking
+392,4,Walking,Walking
+393,4,Walking,Walking
+394,4,Walking,Walking
+395,4,Walking,Walking
+396,4,Walking,Walking
+397,4,Walking,Walking
+398,4,Walking,Walking
+399,4,Walking,Walking
+400,4,Walking,Walking
+401,4,Walking,Walking
+402,4,Walking,Walking
+403,4,Walking,Walking
+404,4,Walking,Walking
+405,4,Walking,Walking
+406,4,Walking,Walking
+407,4,Walking,Walking
+408,4,Walking,Walking
+409,4,Walking,Walking
+410,4,Walking,Walking
+411,4,Walking,Walking
+412,4,Walking,Walking
+413,4,Walking,Walking
+414,4,Walking,Walking
+415,4,Walking downstairs,Walking downstairs
+416,4,Walking downstairs,Walking downstairs
+417,4,Walking downstairs,Walking downstairs
+418,4,Walking downstairs,Walking downstairs
+419,4,Walking downstairs,Walking downstairs
+420,4,Walking downstairs,Walking
+421,4,Walking downstairs,Walking downstairs
+422,4,Walking downstairs,Walking downstairs
+423,4,Walking downstairs,Walking downstairs
+424,4,Walking downstairs,Walking downstairs
+425,4,Walking downstairs,Walking downstairs
+426,4,Walking downstairs,Walking downstairs
+427,4,Walking downstairs,Walking downstairs
+428,4,Walking downstairs,Walking downstairs
+429,4,Walking downstairs,Walking downstairs
+430,4,Walking downstairs,Walking downstairs
+431,4,Walking downstairs,Walking downstairs
+432,4,Walking downstairs,Walking downstairs
+433,4,Walking downstairs,Walking downstairs
+434,4,Walking downstairs,Walking downstairs
+435,4,Walking downstairs,Walking downstairs
+436,4,Walking downstairs,Walking downstairs
+437,4,Walking downstairs,Walking downstairs
+438,4,Walking upstairs,Walking upstairs
+439,4,Walking upstairs,Walking upstairs
+440,4,Walking upstairs,Walking upstairs
+441,4,Walking upstairs,Walking upstairs
+442,4,Walking upstairs,Walking upstairs
+443,4,Walking upstairs,Walking upstairs
+444,4,Walking upstairs,Walking upstairs
+445,4,Walking upstairs,Walking upstairs
+446,4,Walking upstairs,Walking upstairs
+447,4,Walking upstairs,Walking upstairs
+448,4,Walking upstairs,Walking upstairs
+449,4,Walking upstairs,Walking upstairs
+450,4,Walking upstairs,Walking upstairs
+451,4,Walking upstairs,Walking upstairs
+452,4,Walking upstairs,Walking upstairs
+453,4,Walking upstairs,Walking upstairs
+454,4,Walking upstairs,Walking upstairs
+455,4,Walking upstairs,Walking upstairs
+456,4,Walking upstairs,Walking upstairs
+457,4,Walking upstairs,Walking upstairs
+458,4,Walking upstairs,Walking upstairs
+459,4,Walking upstairs,Walking upstairs
+460,4,Walking upstairs,Walking upstairs
+461,4,Walking upstairs,Walking upstairs
+462,4,Walking upstairs,Walking upstairs
+463,4,Walking upstairs,Walking upstairs
+464,4,Walking upstairs,Walking upstairs
+465,4,Walking upstairs,Walking upstairs
+466,4,Standing,Sitting
+467,4,Standing,Standing
+468,4,Standing,Standing
+469,4,Standing,Sitting
+470,4,Standing,Standing
+471,4,Standing,Standing
+472,4,Standing,Standing
+473,4,Standing,Standing
+474,4,Standing,Standing
+475,4,Standing,Standing
+476,4,Standing,Standing
+477,4,Standing,Standing
+478,4,Standing,Standing
+479,4,Standing,Standing
+480,4,Standing,Standing
+481,4,Standing,Standing
+482,4,Standing,Standing
+483,4,Standing,Sitting
+484,4,Standing,Standing
+485,4,Standing,Standing
+486,4,Standing,Standing
+487,4,Standing,Standing
+488,4,Standing,Standing
+489,4,Standing,Standing
+490,4,Standing,Sitting
+491,4,Standing,Standing
+492,4,Standing,Standing
+493,4,Standing,Standing
+494,4,Sitting,Sitting
+495,4,Sitting,Sitting
+496,4,Sitting,Sitting
+497,4,Sitting,Sitting
+498,4,Sitting,Sitting
+499,4,Sitting,Sitting
+500,4,Sitting,Sitting
+501,4,Sitting,Sitting
+502,4,Sitting,Sitting
+503,4,Sitting,Sitting
+504,4,Sitting,Sitting
+505,4,Sitting,Sitting
+506,4,Sitting,Sitting
+507,4,Sitting,Sitting
+508,4,Sitting,Standing
+509,4,Sitting,Sitting
+510,4,Sitting,Sitting
+511,4,Sitting,Standing
+512,4,Sitting,Standing
+513,4,Sitting,Sitting
+514,4,Sitting,Standing
+515,4,Sitting,Standing
+516,4,Sitting,Sitting
+517,4,Sitting,Sitting
+518,4,Sitting,Sitting
+519,4,Sitting,Sitting
+520,4,Lying down,Lying down
+521,4,Lying down,Lying down
+522,4,Lying down,Lying down
+523,4,Lying down,Lying down
+524,4,Lying down,Lying down
+525,4,Lying down,Lying down
+526,4,Lying down,Lying down
+527,4,Lying down,Lying down
+528,4,Lying down,Lying down
+529,4,Lying down,Lying down
+530,4,Lying down,Lying down
+531,4,Lying down,Lying down
+532,4,Lying down,Lying down
+533,4,Lying down,Lying down
+534,4,Lying down,Lying down
+535,4,Lying down,Lying down
+536,4,Lying down,Lying down
+537,4,Lying down,Lying down
+538,4,Lying down,Lying down
+539,4,Lying down,Lying down
+540,4,Lying down,Lying down
+541,4,Lying down,Lying down
+542,4,Lying down,Lying down
+543,4,Lying down,Lying down
+544,4,Walking,Walking
+545,4,Walking,Walking
+546,4,Walking,Walking
+547,4,Walking,Walking
+548,4,Walking,Walking
+549,4,Walking,Walking
+550,4,Walking,Walking
+551,4,Walking,Walking
+552,4,Walking,Walking
+553,4,Walking,Walking
+554,4,Walking,Walking
+555,4,Walking,Walking
+556,4,Walking,Walking
+557,4,Walking,Walking
+558,4,Walking,Walking
+559,4,Walking,Walking
+560,4,Walking,Walking
+561,4,Walking,Walking
+562,4,Walking,Walking
+563,4,Walking,Walking
+564,4,Walking,Walking
+565,4,Walking,Walking
+566,4,Walking,Walking
+567,4,Walking,Walking
+568,4,Walking,Walking
+569,4,Walking,Walking
+570,4,Walking,Walking
+571,4,Walking,Walking
+572,4,Walking,Walking
+573,4,Walking downstairs,Walking downstairs
+574,4,Walking downstairs,Walking downstairs
+575,4,Walking downstairs,Walking downstairs
+576,4,Walking downstairs,Walking downstairs
+577,4,Walking downstairs,Walking downstairs
+578,4,Walking downstairs,Walking downstairs
+579,4,Walking downstairs,Walking downstairs
+580,4,Walking downstairs,Walking downstairs
+581,4,Walking downstairs,Walking downstairs
+582,4,Walking downstairs,Walking downstairs
+583,4,Walking downstairs,Walking downstairs
+584,4,Walking downstairs,Walking downstairs
+585,4,Walking downstairs,Walking downstairs
+586,4,Walking downstairs,Walking downstairs
+587,4,Walking downstairs,Walking downstairs
+588,4,Walking downstairs,Walking downstairs
+589,4,Walking downstairs,Walking downstairs
+590,4,Walking downstairs,Walking downstairs
+591,4,Walking downstairs,Walking downstairs
+592,4,Walking downstairs,Walking downstairs
+593,4,Walking downstairs,Walking downstairs
+594,4,Walking downstairs,Walking downstairs
+595,4,Walking upstairs,Walking upstairs
+596,4,Walking upstairs,Walking upstairs
+597,4,Walking upstairs,Walking upstairs
+598,4,Walking upstairs,Walking upstairs
+599,4,Walking upstairs,Walking upstairs
+600,4,Walking upstairs,Walking upstairs
+601,4,Walking upstairs,Walking upstairs
+602,4,Walking upstairs,Walking upstairs
+603,4,Walking upstairs,Walking upstairs
+604,4,Walking upstairs,Walking upstairs
+605,4,Walking upstairs,Walking upstairs
+606,4,Walking upstairs,Walking
+607,4,Walking upstairs,Walking upstairs
+608,4,Walking upstairs,Walking upstairs
+609,4,Walking upstairs,Walking
+610,4,Walking upstairs,Walking downstairs
+611,4,Walking upstairs,Walking upstairs
+612,4,Walking upstairs,Walking upstairs
+613,4,Walking upstairs,Walking upstairs
+614,4,Walking upstairs,Walking upstairs
+615,4,Walking upstairs,Walking upstairs
+616,4,Walking upstairs,Walking upstairs
+617,4,Walking upstairs,Walking upstairs
+618,4,Walking upstairs,Walking upstairs
+619,9,Standing,Standing
+620,9,Standing,Standing
+621,9,Standing,Standing
+622,9,Standing,Sitting
+623,9,Standing,Sitting
+624,9,Standing,Standing
+625,9,Standing,Standing
+626,9,Standing,Standing
+627,9,Standing,Standing
+628,9,Standing,Sitting
+629,9,Standing,Standing
+630,9,Standing,Standing
+631,9,Standing,Standing
+632,9,Standing,Standing
+633,9,Standing,Standing
+634,9,Standing,Standing
+635,9,Standing,Sitting
+636,9,Standing,Standing
+637,9,Standing,Standing
+638,9,Standing,Standing
+639,9,Standing,Standing
+640,9,Standing,Standing
+641,9,Sitting,Sitting
+642,9,Sitting,Sitting
+643,9,Sitting,Sitting
+644,9,Sitting,Sitting
+645,9,Sitting,Standing
+646,9,Sitting,Sitting
+647,9,Sitting,Sitting
+648,9,Sitting,Sitting
+649,9,Sitting,Sitting
+650,9,Sitting,Sitting
+651,9,Sitting,Sitting
+652,9,Sitting,Sitting
+653,9,Sitting,Sitting
+654,9,Sitting,Sitting
+655,9,Sitting,Sitting
+656,9,Sitting,Sitting
+657,9,Sitting,Sitting
+658,9,Sitting,Sitting
+659,9,Sitting,Sitting
+660,9,Sitting,Sitting
+661,9,Sitting,Sitting
+662,9,Sitting,Sitting
+663,9,Sitting,Sitting
+664,9,Sitting,Sitting
+665,9,Sitting,Sitting
+666,9,Lying down,Lying down
+667,9,Lying down,Lying down
+668,9,Lying down,Lying down
+669,9,Lying down,Lying down
+670,9,Lying down,Lying down
+671,9,Lying down,Lying down
+672,9,Lying down,Lying down
+673,9,Lying down,Lying down
+674,9,Lying down,Lying down
+675,9,Lying down,Lying down
+676,9,Lying down,Lying down
+677,9,Lying down,Lying down
+678,9,Lying down,Lying down
+679,9,Lying down,Lying down
+680,9,Lying down,Lying down
+681,9,Lying down,Lying down
+682,9,Lying down,Lying down
+683,9,Lying down,Lying down
+684,9,Lying down,Lying down
+685,9,Lying down,Lying down
+686,9,Lying down,Lying down
+687,9,Lying down,Lying down
+688,9,Lying down,Lying down
+689,9,Lying down,Lying down
+690,9,Walking,Walking
+691,9,Walking,Walking
+692,9,Walking,Walking
+693,9,Walking,Walking
+694,9,Walking,Walking
+695,9,Walking,Walking
+696,9,Walking,Walking
+697,9,Walking,Walking
+698,9,Walking,Walking
+699,9,Walking,Walking
+700,9,Walking,Walking
+701,9,Walking,Walking
+702,9,Walking,Walking
+703,9,Walking,Walking
+704,9,Walking,Walking
+705,9,Walking,Walking
+706,9,Walking,Walking
+707,9,Walking,Walking
+708,9,Walking,Walking
+709,9,Walking,Walking
+710,9,Walking,Walking
+711,9,Walking,Walking
+712,9,Walking,Walking
+713,9,Walking,Walking
+714,9,Walking,Walking
+715,9,Walking,Walking
+716,9,Walking downstairs,Walking downstairs
+717,9,Walking downstairs,Walking downstairs
+718,9,Walking downstairs,Walking downstairs
+719,9,Walking downstairs,Walking downstairs
+720,9,Walking downstairs,Walking downstairs
+721,9,Walking downstairs,Walking downstairs
+722,9,Walking downstairs,Walking downstairs
+723,9,Walking upstairs,Walking upstairs
+724,9,Walking upstairs,Walking upstairs
+725,9,Walking upstairs,Walking upstairs
+726,9,Walking upstairs,Walking upstairs
+727,9,Walking upstairs,Walking upstairs
+728,9,Walking upstairs,Walking upstairs
+729,9,Walking upstairs,Walking upstairs
+730,9,Walking upstairs,Walking upstairs
+731,9,Walking upstairs,Walking upstairs
+732,9,Walking upstairs,Walking upstairs
+733,9,Walking downstairs,Walking downstairs
+734,9,Walking downstairs,Walking downstairs
+735,9,Walking downstairs,Walking downstairs
+736,9,Walking downstairs,Walking downstairs
+737,9,Walking downstairs,Walking downstairs
+738,9,Walking downstairs,Walking downstairs
+739,9,Walking upstairs,Walking upstairs
+740,9,Walking upstairs,Walking
+741,9,Walking upstairs,Walking
+742,9,Walking upstairs,Walking upstairs
+743,9,Walking upstairs,Walking upstairs
+744,9,Walking upstairs,Walking
+745,9,Walking upstairs,Walking upstairs
+746,9,Walking upstairs,Walking upstairs
+747,9,Walking downstairs,Walking downstairs
+748,9,Walking downstairs,Walking downstairs
+749,9,Walking downstairs,Walking downstairs
+750,9,Walking downstairs,Walking downstairs
+751,9,Walking downstairs,Walking downstairs
+752,9,Walking downstairs,Walking downstairs
+753,9,Walking downstairs,Walking downstairs
+754,9,Walking downstairs,Walking downstairs
+755,9,Walking upstairs,Walking upstairs
+756,9,Walking upstairs,Walking
+757,9,Walking upstairs,Walking
+758,9,Walking upstairs,Walking upstairs
+759,9,Walking upstairs,Walking
+760,9,Walking upstairs,Walking
+761,9,Walking upstairs,Walking
+762,9,Walking upstairs,Walking upstairs
+763,9,Standing,Standing
+764,9,Standing,Standing
+765,9,Standing,Standing
+766,9,Standing,Standing
+767,9,Standing,Standing
+768,9,Standing,Standing
+769,9,Standing,Standing
+770,9,Standing,Standing
+771,9,Standing,Standing
+772,9,Standing,Standing
+773,9,Standing,Standing
+774,9,Standing,Sitting
+775,9,Standing,Sitting
+776,9,Standing,Sitting
+777,9,Standing,Standing
+778,9,Standing,Standing
+779,9,Standing,Standing
+780,9,Standing,Standing
+781,9,Standing,Standing
+782,9,Standing,Standing
+783,9,Standing,Standing
+784,9,Standing,Standing
+785,9,Standing,Standing
+786,9,Sitting,Standing
+787,9,Sitting,Standing
+788,9,Sitting,Standing
+789,9,Sitting,Sitting
+790,9,Sitting,Sitting
+791,9,Sitting,Walking upstairs
+792,9,Sitting,Walking upstairs
+793,9,Sitting,Standing
+794,9,Sitting,Standing
+795,9,Sitting,Sitting
+796,9,Sitting,Sitting
+797,9,Sitting,Standing
+798,9,Sitting,Sitting
+799,9,Sitting,Sitting
+800,9,Sitting,Sitting
+801,9,Sitting,Standing
+802,9,Sitting,Standing
+803,9,Sitting,Sitting
+804,9,Sitting,Sitting
+805,9,Sitting,Sitting
+806,9,Sitting,Sitting
+807,9,Sitting,Sitting
+808,9,Sitting,Sitting
+809,9,Sitting,Sitting
+810,9,Sitting,Sitting
+811,9,Lying down,Lying down
+812,9,Lying down,Lying down
+813,9,Lying down,Lying down
+814,9,Lying down,Lying down
+815,9,Lying down,Lying down
+816,9,Lying down,Lying down
+817,9,Lying down,Lying down
+818,9,Lying down,Lying down
+819,9,Lying down,Lying down
+820,9,Lying down,Lying down
+821,9,Lying down,Lying down
+822,9,Lying down,Lying down
+823,9,Lying down,Lying down
+824,9,Lying down,Lying down
+825,9,Lying down,Lying down
+826,9,Lying down,Lying down
+827,9,Lying down,Lying down
+828,9,Lying down,Lying down
+829,9,Lying down,Lying down
+830,9,Lying down,Lying down
+831,9,Lying down,Lying down
+832,9,Lying down,Lying down
+833,9,Lying down,Lying down
+834,9,Lying down,Lying down
+835,9,Lying down,Lying down
+836,9,Lying down,Lying down
+837,9,Walking,Walking
+838,9,Walking,Walking
+839,9,Walking,Walking
+840,9,Walking,Walking
+841,9,Walking,Walking
+842,9,Walking,Walking
+843,9,Walking,Walking
+844,9,Walking,Walking
+845,9,Walking,Walking
+846,9,Walking,Walking
+847,9,Walking,Walking
+848,9,Walking,Walking
+849,9,Walking,Walking
+850,9,Walking,Walking
+851,9,Walking,Walking
+852,9,Walking,Walking
+853,9,Walking,Walking
+854,9,Walking,Walking
+855,9,Walking,Walking
+856,9,Walking,Walking
+857,9,Walking,Walking
+858,9,Walking,Walking
+859,9,Walking,Walking
+860,9,Walking,Walking
+861,9,Walking,Walking
+862,9,Walking,Walking
+863,9,Walking downstairs,Walking downstairs
+864,9,Walking downstairs,Walking downstairs
+865,9,Walking downstairs,Walking downstairs
+866,9,Walking downstairs,Walking downstairs
+867,9,Walking downstairs,Walking downstairs
+868,9,Walking downstairs,Walking downstairs
+869,9,Walking downstairs,Walking downstairs
+870,9,Walking downstairs,Walking downstairs
+871,9,Walking downstairs,Walking downstairs
+872,9,Walking downstairs,Walking downstairs
+873,9,Walking downstairs,Walking downstairs
+874,9,Walking downstairs,Walking downstairs
+875,9,Walking downstairs,Walking downstairs
+876,9,Walking downstairs,Walking downstairs
+877,9,Walking upstairs,Walking upstairs
+878,9,Walking upstairs,Walking upstairs
+879,9,Walking upstairs,Walking upstairs
+880,9,Walking upstairs,Walking upstairs
+881,9,Walking upstairs,Walking upstairs
+882,9,Walking upstairs,Walking upstairs
+883,9,Walking upstairs,Walking upstairs
+884,9,Walking upstairs,Walking upstairs
+885,9,Walking upstairs,Walking upstairs
+886,9,Walking upstairs,Walking upstairs
+887,9,Walking upstairs,Walking upstairs
+888,9,Walking upstairs,Walking upstairs
+889,9,Walking upstairs,Walking upstairs
+890,9,Walking upstairs,Walking upstairs
+891,9,Walking upstairs,Walking upstairs
+892,9,Walking upstairs,Walking upstairs
+893,9,Walking upstairs,Walking upstairs
+894,9,Walking upstairs,Walking upstairs
+895,9,Walking upstairs,Walking upstairs
+896,9,Walking upstairs,Walking upstairs
+897,9,Walking upstairs,Walking upstairs
+898,9,Walking upstairs,Walking upstairs
+899,9,Walking upstairs,Walking upstairs
+900,9,Walking downstairs,Walking downstairs
+901,9,Walking downstairs,Walking downstairs
+902,9,Walking downstairs,Walking downstairs
+903,9,Walking downstairs,Walking downstairs
+904,9,Walking downstairs,Walking downstairs
+905,9,Walking downstairs,Walking downstairs
+906,9,Walking downstairs,Walking downstairs
+907,10,Standing,Standing
+908,10,Standing,Standing
+909,10,Standing,Standing
+910,10,Standing,Standing
+911,10,Standing,Standing
+912,10,Standing,Standing
+913,10,Standing,Standing
+914,10,Standing,Standing
+915,10,Standing,Standing
+916,10,Standing,Standing
+917,10,Standing,Standing
+918,10,Standing,Standing
+919,10,Standing,Standing
+920,10,Standing,Standing
+921,10,Standing,Standing
+922,10,Standing,Standing
+923,10,Standing,Standing
+924,10,Standing,Standing
+925,10,Standing,Standing
+926,10,Standing,Standing
+927,10,Standing,Standing
+928,10,Standing,Standing
+929,10,Standing,Standing
+930,10,Sitting,Sitting
+931,10,Sitting,Sitting
+932,10,Sitting,Sitting
+933,10,Sitting,Sitting
+934,10,Sitting,Sitting
+935,10,Sitting,Sitting
+936,10,Sitting,Sitting
+937,10,Sitting,Sitting
+938,10,Sitting,Sitting
+939,10,Sitting,Sitting
+940,10,Sitting,Sitting
+941,10,Sitting,Sitting
+942,10,Sitting,Sitting
+943,10,Sitting,Sitting
+944,10,Sitting,Sitting
+945,10,Sitting,Sitting
+946,10,Sitting,Sitting
+947,10,Sitting,Sitting
+948,10,Sitting,Sitting
+949,10,Sitting,Sitting
+950,10,Sitting,Sitting
+951,10,Sitting,Sitting
+952,10,Sitting,Sitting
+953,10,Sitting,Sitting
+954,10,Lying down,Lying down
+955,10,Lying down,Lying down
+956,10,Lying down,Lying down
+957,10,Lying down,Lying down
+958,10,Lying down,Lying down
+959,10,Lying down,Lying down
+960,10,Lying down,Lying down
+961,10,Lying down,Lying down
+962,10,Lying down,Lying down
+963,10,Lying down,Lying down
+964,10,Lying down,Lying down
+965,10,Lying down,Lying down
+966,10,Lying down,Lying down
+967,10,Lying down,Lying down
+968,10,Lying down,Lying down
+969,10,Lying down,Lying down
+970,10,Lying down,Lying down
+971,10,Lying down,Lying down
+972,10,Lying down,Lying down
+973,10,Lying down,Lying down
+974,10,Lying down,Lying down
+975,10,Lying down,Lying down
+976,10,Lying down,Lying down
+977,10,Lying down,Lying down
+978,10,Lying down,Lying down
+979,10,Lying down,Lying down
+980,10,Lying down,Lying down
+981,10,Lying down,Lying down
+982,10,Lying down,Lying down
+983,10,Lying down,Lying down
+984,10,Lying down,Lying down
+985,10,Walking,Walking
+986,10,Walking,Walking
+987,10,Walking,Walking
+988,10,Walking,Walking
+989,10,Walking,Walking
+990,10,Walking,Walking
+991,10,Walking,Walking
+992,10,Walking,Walking
+993,10,Walking,Walking
+994,10,Walking,Walking
+995,10,Walking,Walking
+996,10,Walking,Walking
+997,10,Walking,Walking
+998,10,Walking,Walking
+999,10,Walking,Walking
+1000,10,Walking,Walking
+1001,10,Walking,Walking
+1002,10,Walking,Walking
+1003,10,Walking,Walking
+1004,10,Walking,Walking
+1005,10,Walking,Walking
+1006,10,Walking,Walking
+1007,10,Walking,Walking
+1008,10,Walking,Walking
+1009,10,Walking,Walking
+1010,10,Walking,Walking
+1011,10,Walking,Walking
+1012,10,Walking downstairs,Walking downstairs
+1013,10,Walking downstairs,Walking downstairs
+1014,10,Walking downstairs,Walking downstairs
+1015,10,Walking downstairs,Walking downstairs
+1016,10,Walking downstairs,Walking downstairs
+1017,10,Walking downstairs,Walking downstairs
+1018,10,Walking downstairs,Walking downstairs
+1019,10,Walking downstairs,Walking downstairs
+1020,10,Walking downstairs,Walking downstairs
+1021,10,Walking downstairs,Walking downstairs
+1022,10,Walking downstairs,Walking downstairs
+1023,10,Walking downstairs,Walking downstairs
+1024,10,Walking downstairs,Walking downstairs
+1025,10,Walking downstairs,Walking downstairs
+1026,10,Walking downstairs,Walking downstairs
+1027,10,Walking downstairs,Walking downstairs
+1028,10,Walking downstairs,Walking downstairs
+1029,10,Walking downstairs,Walking downstairs
+1030,10,Walking downstairs,Walking downstairs
+1031,10,Walking upstairs,Walking upstairs
+1032,10,Walking upstairs,Walking downstairs
+1033,10,Walking upstairs,Walking upstairs
+1034,10,Walking upstairs,Walking upstairs
+1035,10,Walking upstairs,Walking upstairs
+1036,10,Walking upstairs,Walking upstairs
+1037,10,Walking upstairs,Walking upstairs
+1038,10,Walking upstairs,Walking upstairs
+1039,10,Walking upstairs,Walking upstairs
+1040,10,Walking upstairs,Walking upstairs
+1041,10,Walking upstairs,Walking upstairs
+1042,10,Walking upstairs,Walking upstairs
+1043,10,Walking upstairs,Walking upstairs
+1044,10,Walking upstairs,Walking upstairs
+1045,10,Walking upstairs,Walking upstairs
+1046,10,Walking upstairs,Walking upstairs
+1047,10,Walking upstairs,Walking upstairs
+1048,10,Walking upstairs,Walking upstairs
+1049,10,Walking upstairs,Walking upstairs
+1050,10,Walking upstairs,Walking upstairs
+1051,10,Walking upstairs,Walking upstairs
+1052,10,Walking upstairs,Walking upstairs
+1053,10,Walking upstairs,Walking upstairs
+1054,10,Standing,Standing
+1055,10,Standing,Sitting
+1056,10,Standing,Standing
+1057,10,Standing,Standing
+1058,10,Standing,Standing
+1059,10,Standing,Standing
+1060,10,Standing,Standing
+1061,10,Standing,Standing
+1062,10,Standing,Standing
+1063,10,Standing,Standing
+1064,10,Standing,Standing
+1065,10,Standing,Standing
+1066,10,Standing,Standing
+1067,10,Standing,Standing
+1068,10,Standing,Standing
+1069,10,Standing,Standing
+1070,10,Standing,Standing
+1071,10,Standing,Sitting
+1072,10,Standing,Sitting
+1073,10,Standing,Standing
+1074,10,Standing,Standing
+1075,10,Sitting,Sitting
+1076,10,Sitting,Sitting
+1077,10,Sitting,Standing
+1078,10,Sitting,Sitting
+1079,10,Sitting,Standing
+1080,10,Sitting,Standing
+1081,10,Sitting,Standing
+1082,10,Sitting,Standing
+1083,10,Sitting,Standing
+1084,10,Sitting,Standing
+1085,10,Sitting,Standing
+1086,10,Sitting,Standing
+1087,10,Sitting,Standing
+1088,10,Sitting,Standing
+1089,10,Sitting,Standing
+1090,10,Sitting,Standing
+1091,10,Sitting,Standing
+1092,10,Sitting,Standing
+1093,10,Sitting,Sitting
+1094,10,Sitting,Sitting
+1095,10,Sitting,Standing
+1096,10,Sitting,Standing
+1097,10,Sitting,Standing
+1098,10,Sitting,Standing
+1099,10,Sitting,Standing
+1100,10,Sitting,Sitting
+1101,10,Sitting,Sitting
+1102,10,Sitting,Standing
+1103,10,Sitting,Sitting
+1104,10,Sitting,Sitting
+1105,10,Lying down,Lying down
+1106,10,Lying down,Lying down
+1107,10,Lying down,Lying down
+1108,10,Lying down,Lying down
+1109,10,Lying down,Lying down
+1110,10,Lying down,Lying down
+1111,10,Lying down,Lying down
+1112,10,Lying down,Lying down
+1113,10,Lying down,Lying down
+1114,10,Lying down,Lying down
+1115,10,Lying down,Lying down
+1116,10,Lying down,Lying down
+1117,10,Lying down,Lying down
+1118,10,Lying down,Lying down
+1119,10,Lying down,Lying down
+1120,10,Lying down,Lying down
+1121,10,Lying down,Lying down
+1122,10,Lying down,Lying down
+1123,10,Lying down,Lying down
+1124,10,Lying down,Lying down
+1125,10,Lying down,Lying down
+1126,10,Lying down,Lying down
+1127,10,Lying down,Lying down
+1128,10,Lying down,Lying down
+1129,10,Lying down,Lying down
+1130,10,Lying down,Lying down
+1131,10,Lying down,Lying down
+1132,10,Walking,Walking
+1133,10,Walking,Walking
+1134,10,Walking,Walking
+1135,10,Walking,Walking
+1136,10,Walking,Walking
+1137,10,Walking,Walking
+1138,10,Walking,Walking
+1139,10,Walking,Walking
+1140,10,Walking,Walking
+1141,10,Walking,Walking
+1142,10,Walking,Walking
+1143,10,Walking,Walking
+1144,10,Walking,Walking
+1145,10,Walking,Walking
+1146,10,Walking,Walking
+1147,10,Walking,Walking
+1148,10,Walking,Walking
+1149,10,Walking,Walking
+1150,10,Walking,Walking
+1151,10,Walking,Walking
+1152,10,Walking,Walking downstairs
+1153,10,Walking,Walking
+1154,10,Walking,Walking
+1155,10,Walking,Walking
+1156,10,Walking,Walking
+1157,10,Walking,Walking
+1158,10,Walking downstairs,Walking downstairs
+1159,10,Walking downstairs,Walking downstairs
+1160,10,Walking downstairs,Walking downstairs
+1161,10,Walking downstairs,Walking downstairs
+1162,10,Walking downstairs,Walking downstairs
+1163,10,Walking downstairs,Walking downstairs
+1164,10,Walking downstairs,Walking downstairs
+1165,10,Walking downstairs,Walking downstairs
+1166,10,Walking downstairs,Walking downstairs
+1167,10,Walking downstairs,Walking downstairs
+1168,10,Walking downstairs,Walking downstairs
+1169,10,Walking downstairs,Walking downstairs
+1170,10,Walking downstairs,Walking downstairs
+1171,10,Walking downstairs,Walking downstairs
+1172,10,Walking downstairs,Walking downstairs
+1173,10,Walking downstairs,Walking downstairs
+1174,10,Walking downstairs,Walking downstairs
+1175,10,Walking downstairs,Walking downstairs
+1176,10,Walking downstairs,Walking downstairs
+1177,10,Walking upstairs,Walking upstairs
+1178,10,Walking upstairs,Walking upstairs
+1179,10,Walking upstairs,Walking
+1180,10,Walking upstairs,Walking upstairs
+1181,10,Walking upstairs,Walking upstairs
+1182,10,Walking upstairs,Walking upstairs
+1183,10,Walking upstairs,Walking upstairs
+1184,10,Walking upstairs,Walking upstairs
+1185,10,Walking upstairs,Walking upstairs
+1186,10,Walking upstairs,Walking upstairs
+1187,10,Walking upstairs,Walking
+1188,10,Walking upstairs,Walking
+1189,10,Walking upstairs,Walking upstairs
+1190,10,Walking upstairs,Walking upstairs
+1191,10,Walking upstairs,Walking upstairs
+1192,10,Walking upstairs,Walking upstairs
+1193,10,Walking upstairs,Walking upstairs
+1194,10,Walking upstairs,Walking upstairs
+1195,10,Walking upstairs,Walking
+1196,10,Walking upstairs,Walking upstairs
+1197,10,Walking upstairs,Walking
+1198,10,Walking upstairs,Walking upstairs
+1199,10,Walking upstairs,Walking upstairs
+1200,10,Walking upstairs,Walking upstairs
+1201,12,Standing,Standing
+1202,12,Standing,Standing
+1203,12,Standing,Standing
+1204,12,Standing,Standing
+1205,12,Standing,Standing
+1206,12,Standing,Standing
+1207,12,Standing,Standing
+1208,12,Standing,Standing
+1209,12,Standing,Standing
+1210,12,Standing,Standing
+1211,12,Standing,Standing
+1212,12,Standing,Standing
+1213,12,Standing,Standing
+1214,12,Standing,Standing
+1215,12,Standing,Standing
+1216,12,Standing,Standing
+1217,12,Standing,Standing
+1218,12,Standing,Standing
+1219,12,Standing,Standing
+1220,12,Standing,Standing
+1221,12,Standing,Standing
+1222,12,Standing,Standing
+1223,12,Standing,Standing
+1224,12,Standing,Standing
+1225,12,Standing,Standing
+1226,12,Standing,Standing
+1227,12,Standing,Standing
+1228,12,Sitting,Sitting
+1229,12,Sitting,Sitting
+1230,12,Sitting,Sitting
+1231,12,Sitting,Sitting
+1232,12,Sitting,Sitting
+1233,12,Sitting,Sitting
+1234,12,Sitting,Sitting
+1235,12,Sitting,Sitting
+1236,12,Sitting,Sitting
+1237,12,Sitting,Sitting
+1238,12,Sitting,Sitting
+1239,12,Sitting,Sitting
+1240,12,Sitting,Sitting
+1241,12,Sitting,Sitting
+1242,12,Sitting,Sitting
+1243,12,Sitting,Sitting
+1244,12,Sitting,Standing
+1245,12,Sitting,Sitting
+1246,12,Sitting,Sitting
+1247,12,Sitting,Sitting
+1248,12,Sitting,Sitting
+1249,12,Sitting,Sitting
+1250,12,Sitting,Sitting
+1251,12,Sitting,Standing
+1252,12,Sitting,Standing
+1253,12,Sitting,Standing
+1254,12,Sitting,Standing
+1255,12,Sitting,Standing
+1256,12,Lying down,Lying down
+1257,12,Lying down,Lying down
+1258,12,Lying down,Lying down
+1259,12,Lying down,Lying down
+1260,12,Lying down,Lying down
+1261,12,Lying down,Lying down
+1262,12,Lying down,Lying down
+1263,12,Lying down,Lying down
+1264,12,Lying down,Lying down
+1265,12,Lying down,Lying down
+1266,12,Lying down,Lying down
+1267,12,Lying down,Lying down
+1268,12,Lying down,Lying down
+1269,12,Lying down,Lying down
+1270,12,Lying down,Lying down
+1271,12,Lying down,Lying down
+1272,12,Lying down,Lying down
+1273,12,Lying down,Lying down
+1274,12,Lying down,Lying down
+1275,12,Lying down,Lying down
+1276,12,Lying down,Lying down
+1277,12,Lying down,Lying down
+1278,12,Lying down,Lying down
+1279,12,Lying down,Lying down
+1280,12,Lying down,Lying down
+1281,12,Lying down,Lying down
+1282,12,Lying down,Lying down
+1283,12,Walking,Walking
+1284,12,Walking,Walking
+1285,12,Walking,Walking
+1286,12,Walking,Walking
+1287,12,Walking,Walking
+1288,12,Walking,Walking
+1289,12,Walking,Walking
+1290,12,Walking,Walking
+1291,12,Walking,Walking
+1292,12,Walking,Walking
+1293,12,Walking,Walking
+1294,12,Walking,Walking
+1295,12,Walking,Walking
+1296,12,Walking,Walking
+1297,12,Walking,Walking
+1298,12,Walking,Walking
+1299,12,Walking,Walking
+1300,12,Walking,Walking
+1301,12,Walking,Walking
+1302,12,Walking,Walking
+1303,12,Walking,Walking
+1304,12,Walking,Walking
+1305,12,Walking,Walking
+1306,12,Walking,Walking
+1307,12,Walking,Walking
+1308,12,Walking,Walking
+1309,12,Walking,Walking
+1310,12,Walking downstairs,Walking downstairs
+1311,12,Walking downstairs,Walking downstairs
+1312,12,Walking downstairs,Walking downstairs
+1313,12,Walking downstairs,Walking downstairs
+1314,12,Walking downstairs,Walking downstairs
+1315,12,Walking downstairs,Walking downstairs
+1316,12,Walking downstairs,Walking downstairs
+1317,12,Walking downstairs,Walking downstairs
+1318,12,Walking downstairs,Walking downstairs
+1319,12,Walking downstairs,Walking downstairs
+1320,12,Walking downstairs,Walking downstairs
+1321,12,Walking downstairs,Walking downstairs
+1322,12,Walking downstairs,Walking downstairs
+1323,12,Walking downstairs,Walking downstairs
+1324,12,Walking downstairs,Walking downstairs
+1325,12,Walking downstairs,Walking downstairs
+1326,12,Walking downstairs,Walking downstairs
+1327,12,Walking downstairs,Walking downstairs
+1328,12,Walking downstairs,Walking downstairs
+1329,12,Walking downstairs,Walking downstairs
+1330,12,Walking downstairs,Walking
+1331,12,Walking downstairs,Walking downstairs
+1332,12,Walking downstairs,Walking downstairs
+1333,12,Walking downstairs,Walking downstairs
+1334,12,Walking downstairs,Walking downstairs
+1335,12,Walking upstairs,Walking upstairs
+1336,12,Walking upstairs,Walking upstairs
+1337,12,Walking upstairs,Walking upstairs
+1338,12,Walking upstairs,Walking upstairs
+1339,12,Walking upstairs,Walking upstairs
+1340,12,Walking upstairs,Walking upstairs
+1341,12,Walking upstairs,Walking upstairs
+1342,12,Walking upstairs,Walking upstairs
+1343,12,Walking upstairs,Walking upstairs
+1344,12,Walking upstairs,Walking upstairs
+1345,12,Walking upstairs,Walking upstairs
+1346,12,Walking upstairs,Walking upstairs
+1347,12,Walking upstairs,Walking upstairs
+1348,12,Walking upstairs,Walking upstairs
+1349,12,Walking upstairs,Walking upstairs
+1350,12,Walking upstairs,Walking upstairs
+1351,12,Walking upstairs,Walking upstairs
+1352,12,Walking upstairs,Walking upstairs
+1353,12,Walking upstairs,Walking upstairs
+1354,12,Walking upstairs,Walking upstairs
+1355,12,Walking upstairs,Walking upstairs
+1356,12,Walking upstairs,Walking upstairs
+1357,12,Walking upstairs,Walking upstairs
+1358,12,Walking upstairs,Walking upstairs
+1359,12,Walking upstairs,Walking upstairs
+1360,12,Walking upstairs,Walking upstairs
+1361,12,Walking upstairs,Walking upstairs
+1362,12,Standing,Standing
+1363,12,Standing,Standing
+1364,12,Standing,Standing
+1365,12,Standing,Standing
+1366,12,Standing,Standing
+1367,12,Standing,Standing
+1368,12,Standing,Standing
+1369,12,Standing,Standing
+1370,12,Standing,Standing
+1371,12,Standing,Standing
+1372,12,Standing,Standing
+1373,12,Standing,Standing
+1374,12,Standing,Standing
+1375,12,Standing,Standing
+1376,12,Standing,Standing
+1377,12,Standing,Standing
+1378,12,Standing,Standing
+1379,12,Standing,Standing
+1380,12,Standing,Standing
+1381,12,Standing,Standing
+1382,12,Standing,Standing
+1383,12,Standing,Standing
+1384,12,Standing,Standing
+1385,12,Standing,Standing
+1386,12,Standing,Standing
+1387,12,Standing,Standing
+1388,12,Standing,Standing
+1389,12,Standing,Standing
+1390,12,Standing,Standing
+1391,12,Standing,Standing
+1392,12,Standing,Standing
+1393,12,Standing,Standing
+1394,12,Standing,Standing
+1395,12,Standing,Standing
+1396,12,Sitting,Sitting
+1397,12,Sitting,Sitting
+1398,12,Sitting,Sitting
+1399,12,Sitting,Sitting
+1400,12,Sitting,Sitting
+1401,12,Sitting,Sitting
+1402,12,Sitting,Sitting
+1403,12,Sitting,Standing
+1404,12,Sitting,Sitting
+1405,12,Sitting,Sitting
+1406,12,Sitting,Sitting
+1407,12,Sitting,Sitting
+1408,12,Sitting,Sitting
+1409,12,Sitting,Sitting
+1410,12,Sitting,Sitting
+1411,12,Sitting,Sitting
+1412,12,Sitting,Sitting
+1413,12,Sitting,Standing
+1414,12,Sitting,Standing
+1415,12,Sitting,Standing
+1416,12,Sitting,Sitting
+1417,12,Sitting,Sitting
+1418,12,Sitting,Sitting
+1419,12,Lying down,Lying down
+1420,12,Lying down,Lying down
+1421,12,Lying down,Lying down
+1422,12,Lying down,Lying down
+1423,12,Lying down,Lying down
+1424,12,Lying down,Lying down
+1425,12,Lying down,Lying down
+1426,12,Lying down,Lying down
+1427,12,Lying down,Lying down
+1428,12,Lying down,Lying down
+1429,12,Lying down,Lying down
+1430,12,Lying down,Lying down
+1431,12,Lying down,Lying down
+1432,12,Lying down,Lying down
+1433,12,Lying down,Lying down
+1434,12,Lying down,Lying down
+1435,12,Lying down,Lying down
+1436,12,Lying down,Lying down
+1437,12,Lying down,Lying down
+1438,12,Lying down,Lying down
+1439,12,Lying down,Lying down
+1440,12,Lying down,Lying down
+1441,12,Lying down,Lying down
+1442,12,Lying down,Lying down
+1443,12,Lying down,Lying down
+1444,12,Lying down,Lying down
+1445,12,Lying down,Lying down
+1446,12,Lying down,Lying down
+1447,12,Lying down,Lying down
+1448,12,Lying down,Lying down
+1449,12,Lying down,Lying down
+1450,12,Lying down,Lying down
+1451,12,Lying down,Lying down
+1452,12,Walking,Walking
+1453,12,Walking,Walking
+1454,12,Walking,Walking
+1455,12,Walking,Walking
+1456,12,Walking,Walking
+1457,12,Walking,Walking
+1458,12,Walking,Walking
+1459,12,Walking,Walking
+1460,12,Walking,Walking
+1461,12,Walking,Walking
+1462,12,Walking,Walking
+1463,12,Walking,Walking
+1464,12,Walking,Walking
+1465,12,Walking,Walking
+1466,12,Walking,Walking
+1467,12,Walking,Walking
+1468,12,Walking,Walking
+1469,12,Walking,Walking
+1470,12,Walking,Walking
+1471,12,Walking,Walking
+1472,12,Walking,Walking
+1473,12,Walking,Walking
+1474,12,Walking,Walking
+1475,12,Walking downstairs,Walking downstairs
+1476,12,Walking downstairs,Walking downstairs
+1477,12,Walking downstairs,Walking downstairs
+1478,12,Walking downstairs,Walking downstairs
+1479,12,Walking downstairs,Walking downstairs
+1480,12,Walking downstairs,Walking downstairs
+1481,12,Walking downstairs,Walking downstairs
+1482,12,Walking downstairs,Walking downstairs
+1483,12,Walking downstairs,Walking downstairs
+1484,12,Walking downstairs,Walking downstairs
+1485,12,Walking downstairs,Walking downstairs
+1486,12,Walking downstairs,Walking downstairs
+1487,12,Walking downstairs,Walking downstairs
+1488,12,Walking downstairs,Walking downstairs
+1489,12,Walking downstairs,Walking downstairs
+1490,12,Walking downstairs,Walking downstairs
+1491,12,Walking downstairs,Walking downstairs
+1492,12,Walking downstairs,Walking downstairs
+1493,12,Walking downstairs,Walking downstairs
+1494,12,Walking downstairs,Walking downstairs
+1495,12,Walking downstairs,Walking downstairs
+1496,12,Walking upstairs,Walking upstairs
+1497,12,Walking upstairs,Walking upstairs
+1498,12,Walking upstairs,Walking upstairs
+1499,12,Walking upstairs,Walking upstairs
+1500,12,Walking upstairs,Walking upstairs
+1501,12,Walking upstairs,Walking upstairs
+1502,12,Walking upstairs,Walking upstairs
+1503,12,Walking upstairs,Walking upstairs
+1504,12,Walking upstairs,Walking upstairs
+1505,12,Walking upstairs,Walking upstairs
+1506,12,Walking upstairs,Walking upstairs
+1507,12,Walking upstairs,Walking upstairs
+1508,12,Walking upstairs,Walking upstairs
+1509,12,Walking upstairs,Walking upstairs
+1510,12,Walking upstairs,Walking upstairs
+1511,12,Walking upstairs,Walking upstairs
+1512,12,Walking upstairs,Walking upstairs
+1513,12,Walking upstairs,Walking upstairs
+1514,12,Walking upstairs,Walking upstairs
+1515,12,Walking upstairs,Walking upstairs
+1516,12,Walking upstairs,Walking upstairs
+1517,12,Walking upstairs,Walking upstairs
+1518,12,Walking upstairs,Walking upstairs
+1519,12,Walking upstairs,Walking upstairs
+1520,12,Walking upstairs,Walking upstairs
+1521,13,Standing,Standing
+1522,13,Standing,Standing
+1523,13,Standing,Standing
+1524,13,Standing,Standing
+1525,13,Standing,Standing
+1526,13,Standing,Standing
+1527,13,Standing,Standing
+1528,13,Standing,Standing
+1529,13,Standing,Standing
+1530,13,Standing,Standing
+1531,13,Standing,Standing
+1532,13,Standing,Standing
+1533,13,Standing,Standing
+1534,13,Standing,Standing
+1535,13,Standing,Standing
+1536,13,Standing,Standing
+1537,13,Standing,Standing
+1538,13,Standing,Standing
+1539,13,Standing,Standing
+1540,13,Standing,Standing
+1541,13,Standing,Standing
+1542,13,Standing,Standing
+1543,13,Standing,Standing
+1544,13,Standing,Standing
+1545,13,Standing,Standing
+1546,13,Standing,Standing
+1547,13,Standing,Standing
+1548,13,Sitting,Sitting
+1549,13,Sitting,Sitting
+1550,13,Sitting,Sitting
+1551,13,Sitting,Sitting
+1552,13,Sitting,Sitting
+1553,13,Sitting,Sitting
+1554,13,Sitting,Sitting
+1555,13,Sitting,Sitting
+1556,13,Sitting,Sitting
+1557,13,Sitting,Sitting
+1558,13,Sitting,Sitting
+1559,13,Sitting,Sitting
+1560,13,Sitting,Sitting
+1561,13,Sitting,Sitting
+1562,13,Sitting,Sitting
+1563,13,Sitting,Sitting
+1564,13,Sitting,Sitting
+1565,13,Sitting,Sitting
+1566,13,Sitting,Sitting
+1567,13,Sitting,Sitting
+1568,13,Sitting,Sitting
+1569,13,Sitting,Sitting
+1570,13,Sitting,Sitting
+1571,13,Sitting,Sitting
+1572,13,Lying down,Lying down
+1573,13,Lying down,Lying down
+1574,13,Lying down,Lying down
+1575,13,Lying down,Lying down
+1576,13,Lying down,Lying down
+1577,13,Lying down,Lying down
+1578,13,Lying down,Lying down
+1579,13,Lying down,Lying down
+1580,13,Lying down,Lying down
+1581,13,Lying down,Lying down
+1582,13,Lying down,Lying down
+1583,13,Lying down,Lying down
+1584,13,Lying down,Lying down
+1585,13,Lying down,Lying down
+1586,13,Lying down,Lying down
+1587,13,Lying down,Lying down
+1588,13,Lying down,Lying down
+1589,13,Lying down,Lying down
+1590,13,Lying down,Lying down
+1591,13,Lying down,Lying down
+1592,13,Lying down,Lying down
+1593,13,Lying down,Lying down
+1594,13,Lying down,Lying down
+1595,13,Lying down,Lying down
+1596,13,Lying down,Lying down
+1597,13,Lying down,Lying down
+1598,13,Lying down,Lying down
+1599,13,Lying down,Lying down
+1600,13,Lying down,Lying down
+1601,13,Lying down,Lying down
+1602,13,Lying down,Lying down
+1603,13,Lying down,Lying down
+1604,13,Lying down,Lying down
+1605,13,Walking,Walking
+1606,13,Walking,Walking
+1607,13,Walking,Walking
+1608,13,Walking,Walking
+1609,13,Walking,Walking
+1610,13,Walking,Walking
+1611,13,Walking,Walking
+1612,13,Walking,Walking
+1613,13,Walking,Walking
+1614,13,Walking,Walking
+1615,13,Walking,Walking
+1616,13,Walking,Walking
+1617,13,Walking,Walking
+1618,13,Walking,Walking
+1619,13,Walking,Walking
+1620,13,Walking,Walking
+1621,13,Walking,Walking
+1622,13,Walking,Walking
+1623,13,Walking,Walking
+1624,13,Walking,Walking
+1625,13,Walking,Walking
+1626,13,Walking,Walking
+1627,13,Walking,Walking
+1628,13,Walking,Walking
+1629,13,Walking,Walking
+1630,13,Walking,Walking
+1631,13,Walking,Walking
+1632,13,Walking,Walking
+1633,13,Walking,Walking
+1634,13,Walking,Walking
+1635,13,Walking downstairs,Walking downstairs
+1636,13,Walking downstairs,Walking
+1637,13,Walking downstairs,Walking
+1638,13,Walking downstairs,Walking
+1639,13,Walking downstairs,Walking downstairs
+1640,13,Walking downstairs,Walking downstairs
+1641,13,Walking downstairs,Walking downstairs
+1642,13,Walking downstairs,Walking downstairs
+1643,13,Walking downstairs,Walking downstairs
+1644,13,Walking downstairs,Walking downstairs
+1645,13,Walking downstairs,Walking downstairs
+1646,13,Walking downstairs,Walking downstairs
+1647,13,Walking downstairs,Walking downstairs
+1648,13,Walking downstairs,Walking downstairs
+1649,13,Walking downstairs,Walking downstairs
+1650,13,Walking downstairs,Walking downstairs
+1651,13,Walking downstairs,Walking downstairs
+1652,13,Walking downstairs,Walking downstairs
+1653,13,Walking downstairs,Walking downstairs
+1654,13,Walking downstairs,Walking downstairs
+1655,13,Walking downstairs,Walking downstairs
+1656,13,Walking downstairs,Walking downstairs
+1657,13,Walking downstairs,Walking downstairs
+1658,13,Walking downstairs,Walking downstairs
+1659,13,Walking downstairs,Walking downstairs
+1660,13,Walking downstairs,Walking downstairs
+1661,13,Walking downstairs,Walking downstairs
+1662,13,Walking upstairs,Walking upstairs
+1663,13,Walking upstairs,Walking upstairs
+1664,13,Walking upstairs,Walking upstairs
+1665,13,Walking upstairs,Walking upstairs
+1666,13,Walking upstairs,Walking upstairs
+1667,13,Walking upstairs,Walking upstairs
+1668,13,Walking upstairs,Walking upstairs
+1669,13,Walking upstairs,Walking upstairs
+1670,13,Walking upstairs,Walking upstairs
+1671,13,Walking upstairs,Walking upstairs
+1672,13,Walking upstairs,Walking upstairs
+1673,13,Walking upstairs,Walking upstairs
+1674,13,Walking upstairs,Walking upstairs
+1675,13,Walking upstairs,Walking upstairs
+1676,13,Walking upstairs,Walking upstairs
+1677,13,Walking upstairs,Walking upstairs
+1678,13,Walking upstairs,Walking upstairs
+1679,13,Walking upstairs,Walking upstairs
+1680,13,Walking upstairs,Walking upstairs
+1681,13,Walking upstairs,Walking upstairs
+1682,13,Walking upstairs,Walking upstairs
+1683,13,Walking upstairs,Walking upstairs
+1684,13,Walking upstairs,Walking upstairs
+1685,13,Walking upstairs,Walking upstairs
+1686,13,Walking upstairs,Walking upstairs
+1687,13,Walking upstairs,Walking upstairs
+1688,13,Walking upstairs,Walking upstairs
+1689,13,Walking upstairs,Walking upstairs
+1690,13,Walking upstairs,Walking upstairs
+1691,13,Walking upstairs,Walking upstairs
+1692,13,Walking upstairs,Walking upstairs
+1693,13,Standing,Standing
+1694,13,Standing,Standing
+1695,13,Standing,Standing
+1696,13,Standing,Standing
+1697,13,Standing,Standing
+1698,13,Standing,Standing
+1699,13,Standing,Standing
+1700,13,Standing,Standing
+1701,13,Standing,Standing
+1702,13,Standing,Standing
+1703,13,Standing,Standing
+1704,13,Standing,Standing
+1705,13,Standing,Standing
+1706,13,Standing,Standing
+1707,13,Standing,Standing
+1708,13,Standing,Standing
+1709,13,Standing,Standing
+1710,13,Standing,Standing
+1711,13,Standing,Standing
+1712,13,Standing,Standing
+1713,13,Standing,Standing
+1714,13,Standing,Standing
+1715,13,Standing,Standing
+1716,13,Standing,Standing
+1717,13,Standing,Standing
+1718,13,Standing,Standing
+1719,13,Standing,Standing
+1720,13,Standing,Standing
+1721,13,Standing,Standing
+1722,13,Standing,Standing
+1723,13,Sitting,Sitting
+1724,13,Sitting,Sitting
+1725,13,Sitting,Sitting
+1726,13,Sitting,Sitting
+1727,13,Sitting,Sitting
+1728,13,Sitting,Sitting
+1729,13,Sitting,Sitting
+1730,13,Sitting,Sitting
+1731,13,Sitting,Sitting
+1732,13,Sitting,Sitting
+1733,13,Sitting,Sitting
+1734,13,Sitting,Sitting
+1735,13,Sitting,Sitting
+1736,13,Sitting,Sitting
+1737,13,Sitting,Sitting
+1738,13,Sitting,Sitting
+1739,13,Sitting,Sitting
+1740,13,Sitting,Sitting
+1741,13,Sitting,Sitting
+1742,13,Sitting,Sitting
+1743,13,Sitting,Sitting
+1744,13,Sitting,Sitting
+1745,13,Sitting,Sitting
+1746,13,Sitting,Sitting
+1747,13,Sitting,Sitting
+1748,13,Lying down,Lying down
+1749,13,Lying down,Lying down
+1750,13,Lying down,Lying down
+1751,13,Lying down,Lying down
+1752,13,Lying down,Lying down
+1753,13,Lying down,Lying down
+1754,13,Lying down,Lying down
+1755,13,Lying down,Lying down
+1756,13,Lying down,Lying down
+1757,13,Lying down,Lying down
+1758,13,Lying down,Lying down
+1759,13,Lying down,Lying down
+1760,13,Lying down,Lying down
+1761,13,Lying down,Lying down
+1762,13,Lying down,Lying down
+1763,13,Lying down,Lying down
+1764,13,Lying down,Lying down
+1765,13,Lying down,Lying down
+1766,13,Lying down,Lying down
+1767,13,Lying down,Lying down
+1768,13,Lying down,Lying down
+1769,13,Lying down,Lying down
+1770,13,Lying down,Lying down
+1771,13,Lying down,Lying down
+1772,13,Lying down,Lying down
+1773,13,Lying down,Lying down
+1774,13,Lying down,Lying down
+1775,13,Lying down,Lying down
+1776,13,Lying down,Lying down
+1777,13,Walking,Walking
+1778,13,Walking,Walking
+1779,13,Walking,Walking
+1780,13,Walking,Walking
+1781,13,Walking,Walking
+1782,13,Walking,Walking
+1783,13,Walking,Walking
+1784,13,Walking,Walking
+1785,13,Walking,Walking
+1786,13,Walking,Walking
+1787,13,Walking,Walking
+1788,13,Walking,Walking
+1789,13,Walking,Walking
+1790,13,Walking,Walking
+1791,13,Walking,Walking
+1792,13,Walking,Walking
+1793,13,Walking,Walking
+1794,13,Walking,Walking
+1795,13,Walking,Walking
+1796,13,Walking,Walking
+1797,13,Walking,Walking
+1798,13,Walking,Walking
+1799,13,Walking,Walking
+1800,13,Walking,Walking
+1801,13,Walking,Walking
+1802,13,Walking,Walking
+1803,13,Walking,Walking
+1804,13,Walking downstairs,Walking downstairs
+1805,13,Walking downstairs,Walking downstairs
+1806,13,Walking downstairs,Walking downstairs
+1807,13,Walking downstairs,Walking downstairs
+1808,13,Walking downstairs,Walking downstairs
+1809,13,Walking downstairs,Walking downstairs
+1810,13,Walking downstairs,Walking downstairs
+1811,13,Walking downstairs,Walking downstairs
+1812,13,Walking downstairs,Walking downstairs
+1813,13,Walking downstairs,Walking downstairs
+1814,13,Walking downstairs,Walking downstairs
+1815,13,Walking downstairs,Walking downstairs
+1816,13,Walking downstairs,Walking downstairs
+1817,13,Walking downstairs,Walking downstairs
+1818,13,Walking downstairs,Walking downstairs
+1819,13,Walking downstairs,Walking downstairs
+1820,13,Walking downstairs,Walking downstairs
+1821,13,Walking downstairs,Walking downstairs
+1822,13,Walking downstairs,Walking downstairs
+1823,13,Walking downstairs,Walking downstairs
+1824,13,Walking upstairs,Walking upstairs
+1825,13,Walking upstairs,Walking upstairs
+1826,13,Walking upstairs,Walking upstairs
+1827,13,Walking upstairs,Walking upstairs
+1828,13,Walking upstairs,Walking upstairs
+1829,13,Walking upstairs,Walking upstairs
+1830,13,Walking upstairs,Walking upstairs
+1831,13,Walking upstairs,Walking upstairs
+1832,13,Walking upstairs,Walking upstairs
+1833,13,Walking upstairs,Walking upstairs
+1834,13,Walking upstairs,Walking upstairs
+1835,13,Walking upstairs,Walking upstairs
+1836,13,Walking upstairs,Walking upstairs
+1837,13,Walking upstairs,Walking upstairs
+1838,13,Walking upstairs,Walking upstairs
+1839,13,Walking upstairs,Walking upstairs
+1840,13,Walking upstairs,Walking upstairs
+1841,13,Walking upstairs,Walking upstairs
+1842,13,Walking upstairs,Walking upstairs
+1843,13,Walking upstairs,Walking upstairs
+1844,13,Walking upstairs,Walking upstairs
+1845,13,Walking upstairs,Walking upstairs
+1846,13,Walking upstairs,Walking upstairs
+1847,13,Walking upstairs,Walking upstairs
+1848,18,Standing,Standing
+1849,18,Standing,Standing
+1850,18,Standing,Standing
+1851,18,Standing,Standing
+1852,18,Standing,Standing
+1853,18,Standing,Standing
+1854,18,Standing,Standing
+1855,18,Standing,Standing
+1856,18,Standing,Standing
+1857,18,Standing,Standing
+1858,18,Standing,Standing
+1859,18,Standing,Standing
+1860,18,Standing,Standing
+1861,18,Standing,Standing
+1862,18,Standing,Standing
+1863,18,Standing,Standing
+1864,18,Standing,Standing
+1865,18,Standing,Standing
+1866,18,Standing,Standing
+1867,18,Standing,Standing
+1868,18,Standing,Standing
+1869,18,Standing,Standing
+1870,18,Standing,Standing
+1871,18,Standing,Standing
+1872,18,Standing,Standing
+1873,18,Standing,Standing
+1874,18,Standing,Standing
+1875,18,Standing,Standing
+1876,18,Standing,Standing
+1877,18,Standing,Standing
+1878,18,Standing,Standing
+1879,18,Standing,Standing
+1880,18,Standing,Standing
+1881,18,Standing,Standing
+1882,18,Standing,Standing
+1883,18,Standing,Standing
+1884,18,Standing,Standing
+1885,18,Standing,Standing
+1886,18,Standing,Standing
+1887,18,Standing,Standing
+1888,18,Sitting,Sitting
+1889,18,Sitting,Sitting
+1890,18,Sitting,Sitting
+1891,18,Sitting,Sitting
+1892,18,Sitting,Sitting
+1893,18,Sitting,Sitting
+1894,18,Sitting,Sitting
+1895,18,Sitting,Sitting
+1896,18,Sitting,Sitting
+1897,18,Sitting,Sitting
+1898,18,Sitting,Sitting
+1899,18,Sitting,Sitting
+1900,18,Sitting,Sitting
+1901,18,Sitting,Sitting
+1902,18,Sitting,Sitting
+1903,18,Sitting,Sitting
+1904,18,Sitting,Sitting
+1905,18,Sitting,Sitting
+1906,18,Sitting,Sitting
+1907,18,Sitting,Sitting
+1908,18,Sitting,Sitting
+1909,18,Sitting,Sitting
+1910,18,Sitting,Sitting
+1911,18,Sitting,Sitting
+1912,18,Sitting,Sitting
+1913,18,Sitting,Sitting
+1914,18,Sitting,Sitting
+1915,18,Sitting,Sitting
+1916,18,Sitting,Sitting
+1917,18,Sitting,Sitting
+1918,18,Lying down,Lying down
+1919,18,Lying down,Lying down
+1920,18,Lying down,Lying down
+1921,18,Lying down,Lying down
+1922,18,Lying down,Lying down
+1923,18,Lying down,Lying down
+1924,18,Lying down,Lying down
+1925,18,Lying down,Lying down
+1926,18,Lying down,Lying down
+1927,18,Lying down,Lying down
+1928,18,Lying down,Lying down
+1929,18,Lying down,Lying down
+1930,18,Lying down,Lying down
+1931,18,Lying down,Lying down
+1932,18,Lying down,Lying down
+1933,18,Lying down,Lying down
+1934,18,Lying down,Lying down
+1935,18,Lying down,Lying down
+1936,18,Lying down,Lying down
+1937,18,Lying down,Lying down
+1938,18,Lying down,Lying down
+1939,18,Lying down,Lying down
+1940,18,Lying down,Lying down
+1941,18,Lying down,Lying down
+1942,18,Lying down,Lying down
+1943,18,Lying down,Lying down
+1944,18,Lying down,Lying down
+1945,18,Lying down,Lying down
+1946,18,Lying down,Lying down
+1947,18,Lying down,Lying down
+1948,18,Lying down,Lying down
+1949,18,Lying down,Lying down
+1950,18,Walking,Walking
+1951,18,Walking,Walking
+1952,18,Walking,Walking
+1953,18,Walking,Walking
+1954,18,Walking,Walking
+1955,18,Walking,Walking
+1956,18,Walking,Walking
+1957,18,Walking,Walking
+1958,18,Walking,Walking
+1959,18,Walking,Walking
+1960,18,Walking,Walking
+1961,18,Walking,Walking
+1962,18,Walking,Walking
+1963,18,Walking,Walking
+1964,18,Walking,Walking
+1965,18,Walking,Walking
+1966,18,Walking,Walking
+1967,18,Walking,Walking
+1968,18,Walking,Walking
+1969,18,Walking,Walking
+1970,18,Walking,Walking
+1971,18,Walking,Walking
+1972,18,Walking,Walking
+1973,18,Walking,Walking
+1974,18,Walking,Walking
+1975,18,Walking,Walking
+1976,18,Walking,Walking
+1977,18,Walking,Walking
+1978,18,Walking,Walking
+1979,18,Walking downstairs,Walking downstairs
+1980,18,Walking downstairs,Walking downstairs
+1981,18,Walking downstairs,Walking downstairs
+1982,18,Walking downstairs,Walking downstairs
+1983,18,Walking downstairs,Walking downstairs
+1984,18,Walking downstairs,Walking downstairs
+1985,18,Walking downstairs,Walking downstairs
+1986,18,Walking downstairs,Walking downstairs
+1987,18,Walking downstairs,Walking downstairs
+1988,18,Walking downstairs,Walking downstairs
+1989,18,Walking upstairs,Walking upstairs
+1990,18,Walking upstairs,Walking upstairs
+1991,18,Walking upstairs,Walking upstairs
+1992,18,Walking upstairs,Walking upstairs
+1993,18,Walking upstairs,Walking upstairs
+1994,18,Walking upstairs,Walking upstairs
+1995,18,Walking upstairs,Walking upstairs
+1996,18,Walking upstairs,Walking upstairs
+1997,18,Walking upstairs,Walking upstairs
+1998,18,Walking upstairs,Walking upstairs
+1999,18,Walking downstairs,Walking downstairs
+2000,18,Walking downstairs,Walking downstairs
+2001,18,Walking downstairs,Walking
+2002,18,Walking downstairs,Walking downstairs
+2003,18,Walking downstairs,Walking downstairs
+2004,18,Walking downstairs,Walking downstairs
+2005,18,Walking downstairs,Walking downstairs
+2006,18,Walking downstairs,Walking downstairs
+2007,18,Walking downstairs,Walking downstairs
+2008,18,Walking upstairs,Walking upstairs
+2009,18,Walking upstairs,Walking upstairs
+2010,18,Walking upstairs,Walking upstairs
+2011,18,Walking upstairs,Walking upstairs
+2012,18,Walking upstairs,Walking upstairs
+2013,18,Walking upstairs,Walking upstairs
+2014,18,Walking upstairs,Walking upstairs
+2015,18,Walking upstairs,Walking upstairs
+2016,18,Walking upstairs,Walking upstairs
+2017,18,Walking downstairs,Walking downstairs
+2018,18,Walking downstairs,Walking downstairs
+2019,18,Walking downstairs,Walking downstairs
+2020,18,Walking downstairs,Walking upstairs
+2021,18,Walking downstairs,Walking downstairs
+2022,18,Walking downstairs,Walking downstairs
+2023,18,Walking downstairs,Walking downstairs
+2024,18,Walking downstairs,Walking downstairs
+2025,18,Walking downstairs,Walking downstairs
+2026,18,Walking upstairs,Walking upstairs
+2027,18,Walking upstairs,Walking upstairs
+2028,18,Walking upstairs,Walking upstairs
+2029,18,Walking upstairs,Walking upstairs
+2030,18,Walking upstairs,Walking upstairs
+2031,18,Walking upstairs,Walking upstairs
+2032,18,Walking upstairs,Walking upstairs
+2033,18,Walking upstairs,Walking upstairs
+2034,18,Walking upstairs,Walking upstairs
+2035,18,Walking upstairs,Walking upstairs
+2036,18,Standing,Standing
+2037,18,Standing,Standing
+2038,18,Standing,Standing
+2039,18,Standing,Standing
+2040,18,Standing,Standing
+2041,18,Standing,Standing
+2042,18,Standing,Standing
+2043,18,Standing,Standing
+2044,18,Standing,Standing
+2045,18,Standing,Standing
+2046,18,Standing,Standing
+2047,18,Standing,Standing
+2048,18,Standing,Standing
+2049,18,Standing,Standing
+2050,18,Standing,Standing
+2051,18,Standing,Standing
+2052,18,Standing,Standing
+2053,18,Standing,Standing
+2054,18,Standing,Standing
+2055,18,Standing,Standing
+2056,18,Standing,Standing
+2057,18,Standing,Standing
+2058,18,Standing,Standing
+2059,18,Standing,Standing
+2060,18,Standing,Standing
+2061,18,Standing,Standing
+2062,18,Standing,Standing
+2063,18,Standing,Standing
+2064,18,Standing,Standing
+2065,18,Standing,Standing
+2066,18,Standing,Standing
+2067,18,Standing,Standing
+2068,18,Standing,Standing
+2069,18,Sitting,Sitting
+2070,18,Sitting,Sitting
+2071,18,Sitting,Sitting
+2072,18,Sitting,Sitting
+2073,18,Sitting,Sitting
+2074,18,Sitting,Sitting
+2075,18,Sitting,Sitting
+2076,18,Sitting,Sitting
+2077,18,Sitting,Sitting
+2078,18,Sitting,Sitting
+2079,18,Sitting,Sitting
+2080,18,Sitting,Sitting
+2081,18,Sitting,Sitting
+2082,18,Sitting,Sitting
+2083,18,Sitting,Sitting
+2084,18,Sitting,Sitting
+2085,18,Sitting,Standing
+2086,18,Sitting,Sitting
+2087,18,Sitting,Sitting
+2088,18,Sitting,Sitting
+2089,18,Sitting,Sitting
+2090,18,Sitting,Sitting
+2091,18,Sitting,Sitting
+2092,18,Sitting,Sitting
+2093,18,Sitting,Sitting
+2094,18,Sitting,Sitting
+2095,18,Sitting,Sitting
+2096,18,Lying down,Lying down
+2097,18,Lying down,Lying down
+2098,18,Lying down,Lying down
+2099,18,Lying down,Lying down
+2100,18,Lying down,Lying down
+2101,18,Lying down,Lying down
+2102,18,Lying down,Lying down
+2103,18,Lying down,Lying down
+2104,18,Lying down,Lying down
+2105,18,Lying down,Lying down
+2106,18,Lying down,Lying down
+2107,18,Lying down,Lying down
+2108,18,Lying down,Lying down
+2109,18,Lying down,Lying down
+2110,18,Lying down,Lying down
+2111,18,Lying down,Lying down
+2112,18,Lying down,Lying down
+2113,18,Lying down,Lying down
+2114,18,Lying down,Lying down
+2115,18,Lying down,Lying down
+2116,18,Lying down,Lying down
+2117,18,Lying down,Lying down
+2118,18,Lying down,Lying down
+2119,18,Lying down,Lying down
+2120,18,Lying down,Lying down
+2121,18,Lying down,Lying down
+2122,18,Lying down,Lying down
+2123,18,Lying down,Lying down
+2124,18,Lying down,Lying down
+2125,18,Lying down,Lying down
+2126,18,Lying down,Lying down
+2127,18,Lying down,Lying down
+2128,18,Lying down,Lying down
+2129,18,Walking,Walking
+2130,18,Walking,Walking
+2131,18,Walking,Walking
+2132,18,Walking,Walking
+2133,18,Walking,Walking
+2134,18,Walking,Walking
+2135,18,Walking,Walking
+2136,18,Walking,Walking
+2137,18,Walking,Walking
+2138,18,Walking,Walking
+2139,18,Walking,Walking
+2140,18,Walking,Walking
+2141,18,Walking,Walking
+2142,18,Walking,Walking
+2143,18,Walking,Walking
+2144,18,Walking,Walking
+2145,18,Walking,Walking
+2146,18,Walking,Walking
+2147,18,Walking,Walking
+2148,18,Walking,Walking
+2149,18,Walking,Walking
+2150,18,Walking,Walking
+2151,18,Walking,Walking
+2152,18,Walking,Walking
+2153,18,Walking,Walking
+2154,18,Walking,Walking
+2155,18,Walking,Walking
+2156,18,Walking downstairs,Walking downstairs
+2157,18,Walking downstairs,Walking downstairs
+2158,18,Walking downstairs,Walking downstairs
+2159,18,Walking downstairs,Walking downstairs
+2160,18,Walking downstairs,Walking downstairs
+2161,18,Walking downstairs,Walking downstairs
+2162,18,Walking downstairs,Walking downstairs
+2163,18,Walking downstairs,Walking downstairs
+2164,18,Walking downstairs,Walking downstairs
+2165,18,Walking downstairs,Walking downstairs
+2166,18,Walking downstairs,Walking downstairs
+2167,18,Walking downstairs,Walking upstairs
+2168,18,Walking downstairs,Walking upstairs
+2169,18,Walking downstairs,Walking upstairs
+2170,18,Walking downstairs,Walking upstairs
+2171,18,Walking downstairs,Walking upstairs
+2172,18,Walking downstairs,Walking downstairs
+2173,18,Walking downstairs,Walking downstairs
+2174,18,Walking upstairs,Walking upstairs
+2175,18,Walking upstairs,Walking upstairs
+2176,18,Walking upstairs,Walking upstairs
+2177,18,Walking upstairs,Walking upstairs
+2178,18,Walking upstairs,Walking upstairs
+2179,18,Walking upstairs,Walking upstairs
+2180,18,Walking upstairs,Walking upstairs
+2181,18,Walking upstairs,Walking upstairs
+2182,18,Walking upstairs,Walking upstairs
+2183,18,Walking upstairs,Walking upstairs
+2184,18,Walking upstairs,Walking upstairs
+2185,18,Walking upstairs,Walking upstairs
+2186,18,Walking upstairs,Walking upstairs
+2187,18,Walking upstairs,Walking upstairs
+2188,18,Walking upstairs,Walking upstairs
+2189,18,Walking upstairs,Walking upstairs
+2190,18,Walking upstairs,Walking upstairs
+2191,18,Walking upstairs,Walking upstairs
+2192,18,Walking upstairs,Walking upstairs
+2193,18,Walking upstairs,Walking upstairs
+2194,18,Walking upstairs,Walking upstairs
+2195,18,Walking upstairs,Walking upstairs
+2196,18,Walking upstairs,Walking upstairs
+2197,18,Walking upstairs,Walking upstairs
+2198,18,Walking upstairs,Walking upstairs
+2199,18,Walking upstairs,Walking upstairs
+2200,18,Walking upstairs,Walking upstairs
+2201,18,Walking upstairs,Walking upstairs
+2202,18,Walking upstairs,Walking upstairs
+2203,18,Walking downstairs,Walking upstairs
+2204,18,Walking downstairs,Walking downstairs
+2205,18,Walking downstairs,Walking downstairs
+2206,18,Walking downstairs,Walking downstairs
+2207,18,Walking downstairs,Walking downstairs
+2208,18,Walking downstairs,Walking upstairs
+2209,18,Walking downstairs,Walking downstairs
+2210,18,Walking downstairs,Walking downstairs
+2211,18,Walking downstairs,Walking downstairs
+2212,20,Standing,Standing
+2213,20,Standing,Standing
+2214,20,Standing,Standing
+2215,20,Standing,Standing
+2216,20,Standing,Standing
+2217,20,Standing,Standing
+2218,20,Standing,Standing
+2219,20,Standing,Standing
+2220,20,Standing,Standing
+2221,20,Standing,Standing
+2222,20,Standing,Standing
+2223,20,Standing,Standing
+2224,20,Standing,Standing
+2225,20,Standing,Standing
+2226,20,Standing,Standing
+2227,20,Standing,Standing
+2228,20,Standing,Standing
+2229,20,Standing,Standing
+2230,20,Standing,Standing
+2231,20,Standing,Standing
+2232,20,Standing,Sitting
+2233,20,Standing,Standing
+2234,20,Standing,Standing
+2235,20,Standing,Standing
+2236,20,Standing,Standing
+2237,20,Standing,Standing
+2238,20,Standing,Standing
+2239,20,Standing,Standing
+2240,20,Standing,Standing
+2241,20,Standing,Standing
+2242,20,Standing,Standing
+2243,20,Standing,Standing
+2244,20,Standing,Standing
+2245,20,Standing,Standing
+2246,20,Standing,Standing
+2247,20,Standing,Standing
+2248,20,Standing,Standing
+2249,20,Standing,Standing
+2250,20,Sitting,Sitting
+2251,20,Sitting,Sitting
+2252,20,Sitting,Sitting
+2253,20,Sitting,Sitting
+2254,20,Sitting,Sitting
+2255,20,Sitting,Sitting
+2256,20,Sitting,Sitting
+2257,20,Sitting,Sitting
+2258,20,Sitting,Sitting
+2259,20,Sitting,Sitting
+2260,20,Sitting,Sitting
+2261,20,Sitting,Sitting
+2262,20,Sitting,Sitting
+2263,20,Sitting,Sitting
+2264,20,Sitting,Sitting
+2265,20,Sitting,Sitting
+2266,20,Sitting,Sitting
+2267,20,Sitting,Sitting
+2268,20,Sitting,Sitting
+2269,20,Sitting,Sitting
+2270,20,Sitting,Sitting
+2271,20,Sitting,Sitting
+2272,20,Sitting,Sitting
+2273,20,Sitting,Sitting
+2274,20,Sitting,Sitting
+2275,20,Sitting,Standing
+2276,20,Sitting,Sitting
+2277,20,Sitting,Sitting
+2278,20,Sitting,Sitting
+2279,20,Sitting,Sitting
+2280,20,Sitting,Sitting
+2281,20,Sitting,Sitting
+2282,20,Sitting,Sitting
+2283,20,Sitting,Sitting
+2284,20,Sitting,Sitting
+2285,20,Sitting,Sitting
+2286,20,Lying down,Lying down
+2287,20,Lying down,Lying down
+2288,20,Lying down,Lying down
+2289,20,Lying down,Lying down
+2290,20,Lying down,Lying down
+2291,20,Lying down,Lying down
+2292,20,Lying down,Lying down
+2293,20,Lying down,Lying down
+2294,20,Lying down,Lying down
+2295,20,Lying down,Lying down
+2296,20,Lying down,Lying down
+2297,20,Lying down,Lying down
+2298,20,Lying down,Lying down
+2299,20,Lying down,Lying down
+2300,20,Lying down,Lying down
+2301,20,Lying down,Lying down
+2302,20,Lying down,Lying down
+2303,20,Lying down,Lying down
+2304,20,Lying down,Lying down
+2305,20,Lying down,Lying down
+2306,20,Lying down,Lying down
+2307,20,Lying down,Lying down
+2308,20,Lying down,Lying down
+2309,20,Lying down,Lying down
+2310,20,Lying down,Lying down
+2311,20,Lying down,Lying down
+2312,20,Lying down,Lying down
+2313,20,Lying down,Lying down
+2314,20,Lying down,Lying down
+2315,20,Lying down,Lying down
+2316,20,Lying down,Lying down
+2317,20,Walking,Walking
+2318,20,Walking,Walking
+2319,20,Walking,Walking
+2320,20,Walking,Walking
+2321,20,Walking,Walking
+2322,20,Walking,Walking
+2323,20,Walking,Walking
+2324,20,Walking,Walking
+2325,20,Walking,Walking
+2326,20,Walking,Walking
+2327,20,Walking,Walking
+2328,20,Walking,Walking
+2329,20,Walking,Walking
+2330,20,Walking,Walking
+2331,20,Walking,Walking
+2332,20,Walking,Walking
+2333,20,Walking,Walking
+2334,20,Walking,Walking
+2335,20,Walking,Walking
+2336,20,Walking,Walking
+2337,20,Walking,Walking
+2338,20,Walking,Walking
+2339,20,Walking,Walking
+2340,20,Walking,Walking
+2341,20,Walking,Walking
+2342,20,Walking,Walking
+2343,20,Walking,Walking
+2344,20,Walking downstairs,Walking downstairs
+2345,20,Walking downstairs,Walking downstairs
+2346,20,Walking downstairs,Walking downstairs
+2347,20,Walking downstairs,Walking downstairs
+2348,20,Walking downstairs,Walking downstairs
+2349,20,Walking downstairs,Walking downstairs
+2350,20,Walking downstairs,Walking downstairs
+2351,20,Walking downstairs,Walking downstairs
+2352,20,Walking downstairs,Walking downstairs
+2353,20,Walking downstairs,Walking downstairs
+2354,20,Walking downstairs,Walking downstairs
+2355,20,Walking downstairs,Walking downstairs
+2356,20,Walking downstairs,Walking downstairs
+2357,20,Walking downstairs,Walking downstairs
+2358,20,Walking downstairs,Walking downstairs
+2359,20,Walking downstairs,Walking upstairs
+2360,20,Walking downstairs,Walking upstairs
+2361,20,Walking downstairs,Walking downstairs
+2362,20,Walking downstairs,Walking downstairs
+2363,20,Walking downstairs,Walking downstairs
+2364,20,Walking downstairs,Walking downstairs
+2365,20,Walking downstairs,Walking downstairs
+2366,20,Walking upstairs,Walking upstairs
+2367,20,Walking upstairs,Walking upstairs
+2368,20,Walking upstairs,Walking upstairs
+2369,20,Walking upstairs,Walking upstairs
+2370,20,Walking upstairs,Walking upstairs
+2371,20,Walking upstairs,Walking upstairs
+2372,20,Walking upstairs,Walking upstairs
+2373,20,Walking upstairs,Walking upstairs
+2374,20,Walking upstairs,Walking upstairs
+2375,20,Walking upstairs,Walking upstairs
+2376,20,Walking upstairs,Walking upstairs
+2377,20,Walking upstairs,Walking upstairs
+2378,20,Walking upstairs,Walking upstairs
+2379,20,Walking upstairs,Walking upstairs
+2380,20,Walking upstairs,Walking upstairs
+2381,20,Walking upstairs,Walking upstairs
+2382,20,Walking upstairs,Walking upstairs
+2383,20,Walking upstairs,Walking upstairs
+2384,20,Walking upstairs,Walking upstairs
+2385,20,Walking upstairs,Walking upstairs
+2386,20,Walking upstairs,Walking upstairs
+2387,20,Walking upstairs,Walking upstairs
+2388,20,Walking upstairs,Walking upstairs
+2389,20,Walking upstairs,Walking upstairs
+2390,20,Walking upstairs,Walking upstairs
+2391,20,Walking upstairs,Walking upstairs
+2392,20,Standing,Standing
+2393,20,Standing,Standing
+2394,20,Standing,Standing
+2395,20,Standing,Standing
+2396,20,Standing,Standing
+2397,20,Standing,Standing
+2398,20,Standing,Standing
+2399,20,Standing,Standing
+2400,20,Standing,Standing
+2401,20,Standing,Standing
+2402,20,Standing,Standing
+2403,20,Standing,Standing
+2404,20,Standing,Standing
+2405,20,Standing,Standing
+2406,20,Standing,Standing
+2407,20,Standing,Standing
+2408,20,Standing,Standing
+2409,20,Standing,Standing
+2410,20,Standing,Standing
+2411,20,Standing,Standing
+2412,20,Standing,Standing
+2413,20,Standing,Standing
+2414,20,Standing,Standing
+2415,20,Standing,Standing
+2416,20,Standing,Standing
+2417,20,Standing,Standing
+2418,20,Standing,Standing
+2419,20,Standing,Standing
+2420,20,Standing,Standing
+2421,20,Standing,Standing
+2422,20,Standing,Standing
+2423,20,Standing,Standing
+2424,20,Standing,Standing
+2425,20,Standing,Standing
+2426,20,Standing,Standing
+2427,20,Sitting,Sitting
+2428,20,Sitting,Standing
+2429,20,Sitting,Sitting
+2430,20,Sitting,Standing
+2431,20,Sitting,Sitting
+2432,20,Sitting,Sitting
+2433,20,Sitting,Sitting
+2434,20,Sitting,Sitting
+2435,20,Sitting,Sitting
+2436,20,Sitting,Sitting
+2437,20,Sitting,Sitting
+2438,20,Sitting,Sitting
+2439,20,Sitting,Sitting
+2440,20,Sitting,Sitting
+2441,20,Sitting,Sitting
+2442,20,Sitting,Sitting
+2443,20,Sitting,Sitting
+2444,20,Sitting,Sitting
+2445,20,Sitting,Sitting
+2446,20,Sitting,Sitting
+2447,20,Sitting,Sitting
+2448,20,Sitting,Sitting
+2449,20,Sitting,Sitting
+2450,20,Sitting,Sitting
+2451,20,Sitting,Sitting
+2452,20,Sitting,Sitting
+2453,20,Sitting,Sitting
+2454,20,Sitting,Sitting
+2455,20,Sitting,Sitting
+2456,20,Sitting,Sitting
+2457,20,Lying down,Lying down
+2458,20,Lying down,Lying down
+2459,20,Lying down,Lying down
+2460,20,Lying down,Lying down
+2461,20,Lying down,Lying down
+2462,20,Lying down,Lying down
+2463,20,Lying down,Lying down
+2464,20,Lying down,Lying down
+2465,20,Lying down,Lying down
+2466,20,Lying down,Lying down
+2467,20,Lying down,Lying down
+2468,20,Lying down,Lying down
+2469,20,Lying down,Lying down
+2470,20,Lying down,Lying down
+2471,20,Lying down,Lying down
+2472,20,Lying down,Lying down
+2473,20,Lying down,Lying down
+2474,20,Lying down,Lying down
+2475,20,Lying down,Lying down
+2476,20,Lying down,Lying down
+2477,20,Lying down,Lying down
+2478,20,Lying down,Lying down
+2479,20,Lying down,Lying down
+2480,20,Lying down,Lying down
+2481,20,Lying down,Lying down
+2482,20,Lying down,Lying down
+2483,20,Lying down,Lying down
+2484,20,Lying down,Lying down
+2485,20,Lying down,Lying down
+2486,20,Lying down,Lying down
+2487,20,Lying down,Lying down
+2488,20,Lying down,Lying down
+2489,20,Lying down,Lying down
+2490,20,Lying down,Lying down
+2491,20,Lying down,Lying down
+2492,20,Lying down,Lying down
+2493,20,Lying down,Lying down
+2494,20,Walking,Walking
+2495,20,Walking,Walking
+2496,20,Walking,Walking
+2497,20,Walking,Walking
+2498,20,Walking,Walking
+2499,20,Walking,Walking
+2500,20,Walking,Walking
+2501,20,Walking,Walking
+2502,20,Walking,Walking
+2503,20,Walking,Walking
+2504,20,Walking,Walking
+2505,20,Walking,Walking
+2506,20,Walking,Walking
+2507,20,Walking,Walking
+2508,20,Walking,Walking
+2509,20,Walking,Walking
+2510,20,Walking,Walking
+2511,20,Walking,Walking
+2512,20,Walking,Walking
+2513,20,Walking,Walking
+2514,20,Walking,Walking
+2515,20,Walking,Walking
+2516,20,Walking,Walking
+2517,20,Walking,Walking
+2518,20,Walking downstairs,Walking downstairs
+2519,20,Walking downstairs,Walking upstairs
+2520,20,Walking downstairs,Walking downstairs
+2521,20,Walking downstairs,Walking downstairs
+2522,20,Walking downstairs,Walking downstairs
+2523,20,Walking downstairs,Walking downstairs
+2524,20,Walking downstairs,Walking downstairs
+2525,20,Walking downstairs,Walking downstairs
+2526,20,Walking downstairs,Walking downstairs
+2527,20,Walking downstairs,Walking upstairs
+2528,20,Walking downstairs,Walking downstairs
+2529,20,Walking downstairs,Walking downstairs
+2530,20,Walking downstairs,Walking upstairs
+2531,20,Walking downstairs,Walking downstairs
+2532,20,Walking downstairs,Walking downstairs
+2533,20,Walking downstairs,Walking downstairs
+2534,20,Walking downstairs,Walking downstairs
+2535,20,Walking downstairs,Walking downstairs
+2536,20,Walking downstairs,Walking downstairs
+2537,20,Walking downstairs,Walking downstairs
+2538,20,Walking downstairs,Walking upstairs
+2539,20,Walking downstairs,Walking downstairs
+2540,20,Walking downstairs,Walking upstairs
+2541,20,Walking upstairs,Walking upstairs
+2542,20,Walking upstairs,Walking upstairs
+2543,20,Walking upstairs,Walking upstairs
+2544,20,Walking upstairs,Walking upstairs
+2545,20,Walking upstairs,Walking upstairs
+2546,20,Walking upstairs,Walking upstairs
+2547,20,Walking upstairs,Walking upstairs
+2548,20,Walking upstairs,Walking upstairs
+2549,20,Walking upstairs,Walking upstairs
+2550,20,Walking upstairs,Walking upstairs
+2551,20,Walking upstairs,Walking upstairs
+2552,20,Walking upstairs,Walking upstairs
+2553,20,Walking upstairs,Walking upstairs
+2554,20,Walking upstairs,Walking upstairs
+2555,20,Walking upstairs,Walking upstairs
+2556,20,Walking upstairs,Walking upstairs
+2557,20,Walking upstairs,Walking upstairs
+2558,20,Walking upstairs,Walking upstairs
+2559,20,Walking upstairs,Walking upstairs
+2560,20,Walking upstairs,Walking upstairs
+2561,20,Walking upstairs,Walking upstairs
+2562,20,Walking upstairs,Walking upstairs
+2563,20,Walking upstairs,Walking upstairs
+2564,20,Walking upstairs,Walking upstairs
+2565,20,Walking upstairs,Walking upstairs
+2566,24,Standing,Standing
+2567,24,Standing,Standing
+2568,24,Standing,Standing
+2569,24,Standing,Standing
+2570,24,Standing,Standing
+2571,24,Standing,Standing
+2572,24,Standing,Standing
+2573,24,Standing,Standing
+2574,24,Standing,Standing
+2575,24,Standing,Standing
+2576,24,Standing,Standing
+2577,24,Standing,Standing
+2578,24,Standing,Standing
+2579,24,Standing,Standing
+2580,24,Standing,Standing
+2581,24,Standing,Standing
+2582,24,Standing,Standing
+2583,24,Standing,Standing
+2584,24,Standing,Standing
+2585,24,Standing,Standing
+2586,24,Standing,Standing
+2587,24,Standing,Standing
+2588,24,Standing,Standing
+2589,24,Standing,Standing
+2590,24,Standing,Standing
+2591,24,Standing,Standing
+2592,24,Standing,Standing
+2593,24,Standing,Standing
+2594,24,Standing,Standing
+2595,24,Standing,Standing
+2596,24,Standing,Standing
+2597,24,Standing,Standing
+2598,24,Standing,Sitting
+2599,24,Sitting,Sitting
+2600,24,Sitting,Sitting
+2601,24,Sitting,Sitting
+2602,24,Sitting,Sitting
+2603,24,Sitting,Sitting
+2604,24,Sitting,Sitting
+2605,24,Sitting,Sitting
+2606,24,Sitting,Sitting
+2607,24,Sitting,Sitting
+2608,24,Sitting,Sitting
+2609,24,Sitting,Sitting
+2610,24,Sitting,Sitting
+2611,24,Sitting,Sitting
+2612,24,Sitting,Sitting
+2613,24,Sitting,Sitting
+2614,24,Sitting,Sitting
+2615,24,Sitting,Sitting
+2616,24,Sitting,Sitting
+2617,24,Sitting,Sitting
+2618,24,Sitting,Sitting
+2619,24,Sitting,Sitting
+2620,24,Sitting,Sitting
+2621,24,Sitting,Sitting
+2622,24,Sitting,Sitting
+2623,24,Sitting,Sitting
+2624,24,Sitting,Sitting
+2625,24,Sitting,Sitting
+2626,24,Sitting,Sitting
+2627,24,Sitting,Sitting
+2628,24,Sitting,Sitting
+2629,24,Sitting,Sitting
+2630,24,Sitting,Sitting
+2631,24,Sitting,Sitting
+2632,24,Sitting,Sitting
+2633,24,Lying down,Lying down
+2634,24,Lying down,Lying down
+2635,24,Lying down,Lying down
+2636,24,Lying down,Lying down
+2637,24,Lying down,Lying down
+2638,24,Lying down,Lying down
+2639,24,Lying down,Lying down
+2640,24,Lying down,Lying down
+2641,24,Lying down,Lying down
+2642,24,Lying down,Lying down
+2643,24,Lying down,Lying down
+2644,24,Lying down,Lying down
+2645,24,Lying down,Lying down
+2646,24,Lying down,Lying down
+2647,24,Lying down,Lying down
+2648,24,Lying down,Lying down
+2649,24,Lying down,Lying down
+2650,24,Lying down,Lying down
+2651,24,Lying down,Lying down
+2652,24,Lying down,Lying down
+2653,24,Lying down,Lying down
+2654,24,Lying down,Lying down
+2655,24,Lying down,Lying down
+2656,24,Lying down,Lying down
+2657,24,Lying down,Lying down
+2658,24,Lying down,Lying down
+2659,24,Lying down,Lying down
+2660,24,Lying down,Lying down
+2661,24,Lying down,Lying down
+2662,24,Lying down,Lying down
+2663,24,Lying down,Lying down
+2664,24,Lying down,Lying down
+2665,24,Lying down,Lying down
+2666,24,Lying down,Lying down
+2667,24,Lying down,Lying down
+2668,24,Lying down,Lying down
+2669,24,Walking,Walking
+2670,24,Walking,Walking
+2671,24,Walking,Walking
+2672,24,Walking,Walking
+2673,24,Walking,Walking
+2674,24,Walking,Walking
+2675,24,Walking,Walking
+2676,24,Walking,Walking
+2677,24,Walking,Walking
+2678,24,Walking,Walking
+2679,24,Walking,Walking
+2680,24,Walking,Walking
+2681,24,Walking,Walking
+2682,24,Walking,Walking
+2683,24,Walking,Walking
+2684,24,Walking,Walking
+2685,24,Walking,Walking
+2686,24,Walking,Walking
+2687,24,Walking,Walking
+2688,24,Walking,Walking
+2689,24,Walking,Walking
+2690,24,Walking,Walking
+2691,24,Walking,Walking
+2692,24,Walking,Walking
+2693,24,Walking,Walking
+2694,24,Walking,Walking
+2695,24,Walking,Walking
+2696,24,Walking,Walking
+2697,24,Walking downstairs,Walking downstairs
+2698,24,Walking downstairs,Walking downstairs
+2699,24,Walking downstairs,Walking downstairs
+2700,24,Walking downstairs,Walking downstairs
+2701,24,Walking downstairs,Walking downstairs
+2702,24,Walking downstairs,Walking downstairs
+2703,24,Walking downstairs,Walking downstairs
+2704,24,Walking downstairs,Walking downstairs
+2705,24,Walking downstairs,Walking downstairs
+2706,24,Walking downstairs,Walking downstairs
+2707,24,Walking downstairs,Walking downstairs
+2708,24,Walking downstairs,Walking downstairs
+2709,24,Walking downstairs,Walking downstairs
+2710,24,Walking downstairs,Walking downstairs
+2711,24,Walking downstairs,Walking downstairs
+2712,24,Walking downstairs,Walking downstairs
+2713,24,Walking downstairs,Walking downstairs
+2714,24,Walking downstairs,Walking downstairs
+2715,24,Walking downstairs,Walking downstairs
+2716,24,Walking downstairs,Walking downstairs
+2717,24,Walking downstairs,Walking downstairs
+2718,24,Walking downstairs,Walking downstairs
+2719,24,Walking downstairs,Walking downstairs
+2720,24,Walking downstairs,Walking downstairs
+2721,24,Walking downstairs,Walking downstairs
+2722,24,Walking downstairs,Walking downstairs
+2723,24,Walking downstairs,Walking downstairs
+2724,24,Walking upstairs,Walking upstairs
+2725,24,Walking upstairs,Walking upstairs
+2726,24,Walking upstairs,Walking upstairs
+2727,24,Walking upstairs,Walking upstairs
+2728,24,Walking upstairs,Walking upstairs
+2729,24,Walking upstairs,Walking upstairs
+2730,24,Walking upstairs,Walking upstairs
+2731,24,Walking upstairs,Walking upstairs
+2732,24,Walking upstairs,Walking upstairs
+2733,24,Walking upstairs,Walking
+2734,24,Walking upstairs,Walking upstairs
+2735,24,Walking upstairs,Walking upstairs
+2736,24,Walking upstairs,Walking upstairs
+2737,24,Walking upstairs,Walking upstairs
+2738,24,Walking upstairs,Walking upstairs
+2739,24,Walking upstairs,Walking upstairs
+2740,24,Walking upstairs,Walking upstairs
+2741,24,Walking upstairs,Walking upstairs
+2742,24,Walking upstairs,Walking upstairs
+2743,24,Walking upstairs,Walking upstairs
+2744,24,Walking upstairs,Walking upstairs
+2745,24,Walking upstairs,Walking upstairs
+2746,24,Walking upstairs,Walking upstairs
+2747,24,Walking upstairs,Walking upstairs
+2748,24,Walking upstairs,Walking upstairs
+2749,24,Walking upstairs,Walking upstairs
+2750,24,Walking upstairs,Walking upstairs
+2751,24,Walking upstairs,Walking upstairs
+2752,24,Walking upstairs,Walking upstairs
+2753,24,Standing,Standing
+2754,24,Standing,Standing
+2755,24,Standing,Standing
+2756,24,Standing,Standing
+2757,24,Standing,Sitting
+2758,24,Standing,Standing
+2759,24,Standing,Standing
+2760,24,Standing,Standing
+2761,24,Standing,Standing
+2762,24,Standing,Standing
+2763,24,Standing,Standing
+2764,24,Standing,Standing
+2765,24,Standing,Standing
+2766,24,Standing,Standing
+2767,24,Standing,Standing
+2768,24,Standing,Standing
+2769,24,Standing,Standing
+2770,24,Standing,Standing
+2771,24,Standing,Standing
+2772,24,Standing,Standing
+2773,24,Standing,Standing
+2774,24,Standing,Standing
+2775,24,Standing,Standing
+2776,24,Standing,Standing
+2777,24,Standing,Standing
+2778,24,Standing,Standing
+2779,24,Standing,Standing
+2780,24,Standing,Standing
+2781,24,Standing,Standing
+2782,24,Standing,Standing
+2783,24,Standing,Standing
+2784,24,Standing,Standing
+2785,24,Standing,Standing
+2786,24,Standing,Standing
+2787,24,Standing,Standing
+2788,24,Standing,Standing
+2789,24,Sitting,Sitting
+2790,24,Sitting,Sitting
+2791,24,Sitting,Sitting
+2792,24,Sitting,Sitting
+2793,24,Sitting,Sitting
+2794,24,Sitting,Sitting
+2795,24,Sitting,Sitting
+2796,24,Sitting,Sitting
+2797,24,Sitting,Sitting
+2798,24,Sitting,Sitting
+2799,24,Sitting,Sitting
+2800,24,Sitting,Sitting
+2801,24,Sitting,Sitting
+2802,24,Sitting,Sitting
+2803,24,Sitting,Sitting
+2804,24,Sitting,Sitting
+2805,24,Sitting,Sitting
+2806,24,Sitting,Sitting
+2807,24,Sitting,Sitting
+2808,24,Sitting,Sitting
+2809,24,Sitting,Sitting
+2810,24,Sitting,Sitting
+2811,24,Sitting,Sitting
+2812,24,Sitting,Sitting
+2813,24,Sitting,Sitting
+2814,24,Sitting,Sitting
+2815,24,Sitting,Sitting
+2816,24,Sitting,Sitting
+2817,24,Sitting,Sitting
+2818,24,Sitting,Sitting
+2819,24,Sitting,Sitting
+2820,24,Sitting,Sitting
+2821,24,Sitting,Sitting
+2822,24,Sitting,Sitting
+2823,24,Lying down,Lying down
+2824,24,Lying down,Lying down
+2825,24,Lying down,Lying down
+2826,24,Lying down,Lying down
+2827,24,Lying down,Lying down
+2828,24,Lying down,Lying down
+2829,24,Lying down,Lying down
+2830,24,Lying down,Lying down
+2831,24,Lying down,Lying down
+2832,24,Lying down,Lying down
+2833,24,Lying down,Lying down
+2834,24,Lying down,Lying down
+2835,24,Lying down,Lying down
+2836,24,Lying down,Lying down
+2837,24,Lying down,Lying down
+2838,24,Lying down,Lying down
+2839,24,Lying down,Lying down
+2840,24,Lying down,Lying down
+2841,24,Lying down,Lying down
+2842,24,Lying down,Lying down
+2843,24,Lying down,Lying down
+2844,24,Lying down,Lying down
+2845,24,Lying down,Lying down
+2846,24,Lying down,Lying down
+2847,24,Lying down,Lying down
+2848,24,Lying down,Lying down
+2849,24,Lying down,Lying down
+2850,24,Lying down,Lying down
+2851,24,Lying down,Lying down
+2852,24,Lying down,Lying down
+2853,24,Lying down,Lying down
+2854,24,Lying down,Lying down
+2855,24,Lying down,Lying down
+2856,24,Lying down,Lying down
+2857,24,Lying down,Lying down
+2858,24,Lying down,Lying down
+2859,24,Walking,Walking
+2860,24,Walking,Walking
+2861,24,Walking,Walking
+2862,24,Walking,Walking
+2863,24,Walking,Walking
+2864,24,Walking,Walking
+2865,24,Walking,Walking
+2866,24,Walking,Walking
+2867,24,Walking,Walking
+2868,24,Walking,Walking
+2869,24,Walking,Walking
+2870,24,Walking,Walking
+2871,24,Walking,Walking
+2872,24,Walking,Walking
+2873,24,Walking,Walking
+2874,24,Walking,Walking
+2875,24,Walking,Walking
+2876,24,Walking,Walking
+2877,24,Walking,Walking
+2878,24,Walking,Walking
+2879,24,Walking,Walking
+2880,24,Walking,Walking
+2881,24,Walking,Walking
+2882,24,Walking,Walking
+2883,24,Walking,Walking
+2884,24,Walking,Walking
+2885,24,Walking,Walking
+2886,24,Walking,Walking
+2887,24,Walking,Walking
+2888,24,Walking,Walking
+2889,24,Walking downstairs,Walking downstairs
+2890,24,Walking downstairs,Walking downstairs
+2891,24,Walking downstairs,Walking downstairs
+2892,24,Walking downstairs,Walking downstairs
+2893,24,Walking downstairs,Walking downstairs
+2894,24,Walking downstairs,Walking downstairs
+2895,24,Walking downstairs,Walking downstairs
+2896,24,Walking downstairs,Walking downstairs
+2897,24,Walking downstairs,Walking downstairs
+2898,24,Walking downstairs,Walking downstairs
+2899,24,Walking downstairs,Walking downstairs
+2900,24,Walking downstairs,Walking downstairs
+2901,24,Walking downstairs,Walking downstairs
+2902,24,Walking downstairs,Walking downstairs
+2903,24,Walking downstairs,Walking downstairs
+2904,24,Walking downstairs,Walking downstairs
+2905,24,Walking downstairs,Walking downstairs
+2906,24,Walking downstairs,Walking downstairs
+2907,24,Walking downstairs,Walking downstairs
+2908,24,Walking upstairs,Walking upstairs
+2909,24,Walking upstairs,Walking upstairs
+2910,24,Walking upstairs,Walking upstairs
+2911,24,Walking upstairs,Walking upstairs
+2912,24,Walking upstairs,Walking upstairs
+2913,24,Walking upstairs,Walking upstairs
+2914,24,Walking upstairs,Walking upstairs
+2915,24,Walking upstairs,Walking upstairs
+2916,24,Walking upstairs,Walking upstairs
+2917,24,Walking upstairs,Walking upstairs
+2918,24,Walking upstairs,Walking upstairs
+2919,24,Walking upstairs,Walking upstairs
+2920,24,Walking upstairs,Walking upstairs
+2921,24,Walking upstairs,Walking upstairs
+2922,24,Walking upstairs,Walking upstairs
+2923,24,Walking upstairs,Walking upstairs
+2924,24,Walking upstairs,Walking upstairs
+2925,24,Walking upstairs,Walking upstairs
+2926,24,Walking upstairs,Walking upstairs
+2927,24,Walking upstairs,Walking upstairs
+2928,24,Walking downstairs,Walking downstairs
+2929,24,Walking downstairs,Walking downstairs
+2930,24,Walking downstairs,Walking downstairs
+2931,24,Walking downstairs,Walking downstairs
+2932,24,Walking downstairs,Walking downstairs
+2933,24,Walking downstairs,Walking downstairs
+2934,24,Walking downstairs,Walking downstairs
+2935,24,Walking downstairs,Walking downstairs
+2936,24,Walking downstairs,Walking downstairs
+2937,24,Walking upstairs,Walking upstairs
+2938,24,Walking upstairs,Walking upstairs
+2939,24,Walking upstairs,Walking upstairs
+2940,24,Walking upstairs,Walking upstairs
+2941,24,Walking upstairs,Walking upstairs
+2942,24,Walking upstairs,Walking upstairs
+2943,24,Walking upstairs,Walking upstairs
+2944,24,Walking upstairs,Walking upstairs
+2945,24,Walking upstairs,Walking upstairs
+2946,24,Walking upstairs,Walking upstairs
