@@ -28,6 +28,7 @@ from wearable_har.data_loader import HARPartition, dataset_available, load_parti
 from wearable_har.feature_extraction import extract_features
 from wearable_har.models import MODELS
 from wearable_har.signal_processing import power_spectrum, sensor_axes, sensor_magnitude
+from wearable_har.visualization import share_label
 
 SENSORS = {
     "Accelerometer: total acceleration": ("total_acc", "Acceleration (g)"),
@@ -41,11 +42,11 @@ METHODS = {"tree": "Extra-trees ranking", "anova": "ANOVA F ranking", "pca": "PC
 COLORSCALE = [[0, "#FFFFFF"], [0.5, "#9DB3CB"], [1, NAVY]]
 KEY_FEATURES = [
     "total_acc_x_mean", "total_acc_y_mean", "total_acc_z_mean", "body_acc_mag_rms",
-    "body_acc_mag_dom_freq", "gyro_mag_rms",
+    "total_acc_mag_dom_freq", "gyro_mag_rms",
 ]  # fmt: skip
 FEATURE_UNITS = {
     "total_acc_x_mean": "g", "total_acc_y_mean": "g", "total_acc_z_mean": "g",
-    "body_acc_mag_rms": "g", "body_acc_mag_dom_freq": "Hz", "gyro_mag_rms": "rad/s",
+    "body_acc_mag_rms": "g", "total_acc_mag_dom_freq": "Hz", "gyro_mag_rms": "rad/s",
 }  # fmt: skip
 TIME = np.arange(WINDOW_LENGTH) / SAMPLING_RATE
 
@@ -61,7 +62,8 @@ def style(figure: go.Figure, x_title: str, y_title: str, height: int = 340) -> g
         paper_bgcolor="rgba(0,0,0,0)",
         plot_bgcolor="rgba(0,0,0,0)",
         font={"color": NAVY},
-        legend={"orientation": "h", "y": 1.12, "x": 0},
+        legend={"orientation": "h", "y": 1.12, "x": 0, "traceorder": "normal"},
+        modebar={"bgcolor": "rgba(0,0,0,0)", "color": "#B8C2CE", "activecolor": SLATE},
         xaxis_title=x_title,
         yaxis_title=y_title,
     )
@@ -107,7 +109,7 @@ def confusion_plot(matrix: pd.DataFrame, height: int = 430) -> go.Figure:
     figure = go.Figure(
         go.Heatmap(
             z=share, x=matrix.columns, y=matrix.index, zmin=0, zmax=1, colorscale=COLORSCALE,
-            text=[[f"{n}<br>{s:.0%}" for n, s in zip(*r, strict=True)]
+            text=[[f"{n}<br>{share_label(s)}" for n, s in zip(*r, strict=True)]
                   for r in zip(counts, share, strict=True)],
             texttemplate="%{text}", colorbar={"title": "Row share", "tickformat": ".0%"},
             hovertemplate="Actual %{y}<br>Predicted %{x}<br>%{z:.1%} of actual<extra></extra>",
@@ -250,11 +252,11 @@ def explorer_tab() -> None:
     figure.update_traces(mode="lines", hovertemplate="%{y:.2e}")
     figure.update_layout(hovermode="x unified")
     squared = "g²/Hz" if sensor != "gyro" else "(rad/s)²/Hz"
-    st.plotly_chart(style(figure, "Frequency (Hz)", f"Power spectral density ({squared})", 300))
+    st.plotly_chart(style(figure, "Frequency (Hz)", f"PSD ({squared})", 300))
     st.caption(
-        "The mean is removed before the spectrum is computed. A 2.56 s window gives bins 0.39 Hz "
-        "apart, so nearby walking cadences cannot be separated. The dataset authors had already "
-        "removed content above 20 Hz."
+        "PSD is power spectral density. The mean is removed before it is computed. A 2.56 s "
+        "window gives bins 0.39 Hz apart, so nearby walking cadences cannot be separated. The "
+        "dataset authors had already removed content above 20 Hz."
     )
 
 
@@ -317,7 +319,7 @@ def prediction_tab() -> None:
         ),
         hide_index=True,
     )
-    right.caption("Computed by this project from the raw window, in physical units.")
+    right.caption("Computed by this project from the window's signals, in physical units.")
     every = ["X", "Y", "Z", "Magnitude"]
     left, right = st.columns(2)
     left.plotly_chart(waveform_plot(window[0], "total_acc", "Acceleration (g)", every))
@@ -464,8 +466,8 @@ def explain_tab() -> None:
         "gravity off the x axis.\n"
         "- **`body_acc_*` spread and energy (movement intensity).** Foot strikes and trunk motion "
         "raise these when walking, most of all when going downstairs.\n"
-        "- **`gyro_*` (trunk rotation).** Pelvic and trunk rotation differ between level walking "
-        "and stairs.\n"
+        "- **`gyro_*` (trunk rotation).** Rotation differs between level walking and stairs. When "
+        "still, people sway more standing than sitting, and the gyroscope picks that up.\n"
         "- **Frequency features (rhythm).** Repeated steps put power at the step rate and its "
         "multiples."
     )
@@ -495,12 +497,15 @@ def sensors_tab() -> None:
     st.caption("Error bars are 95% intervals from resampling the nine held-out participants.")
     gains = table("test_modality_differences.csv")
     gains["config"] = gains["config"].map(CONFIGS)
+    gains["metric"] = gains["metric"].map({"accuracy": "Accuracy", "macro_f1": "Macro F1"})
+    gains = gains[["config", "comparison", "metric", "estimate", "ci_low", "ci_high"]]
+    gains.columns = ["Features", "Comparison", "Metric", "Difference", "95% low", "95% high"]
     st.dataframe(
-        gains[["config", "comparison", "metric", "estimate", "ci_low", "ci_high"]],
+        gains,
         hide_index=True,
         column_config={
             c: st.column_config.NumberColumn(format="%.3f")
-            for c in ("estimate", "ci_low", "ci_high")
+            for c in ("Difference", "95% low", "95% high")
         },
     )
     left, right = st.columns(2)
@@ -587,7 +592,10 @@ def sedentary_tab() -> None:
     figure.add_scatter(x=roc["fpr"], y=roc["tpr"], name="Model", line_color=NAVY)
     figure.add_scatter(x=[0, 1], y=[0, 1], name="Chance", line={"color": SLATE, "dash": "dash"})
     two.markdown("**ROC curve**")
-    two.plotly_chart(style(figure, "False positive rate", "True positive rate"))
+    two.plotly_chart(
+        style(figure, "False positive rate", "True positive rate"),
+        config={"displayModeBar": False},
+    )
     positives = result["true_positive"] + result["false_negative"]
     share = positives / matrix.to_numpy().sum()
     figure = go.Figure()
@@ -597,13 +605,20 @@ def sedentary_tab() -> None:
     )
     figure.update_yaxes(range=[0, 1.03])
     three.markdown("**Precision-recall curve**")
-    three.plotly_chart(style(figure, "Recall", "Precision"))
+    three.plotly_chart(style(figure, "Recall", "Precision"), config={"displayModeBar": False})
     st.markdown("**Where the errors come from**")
     detail = table("sedentary_by_activity.csv")
-    detail["share_called_sedentary"] = detail["called_sedentary"] / detail["windows"]
+    detail["Share"] = detail["called_sedentary"] / detail["windows"]
+    detail = detail.rename(
+        columns={
+            "activity": "Actual activity",
+            "called_sedentary": "Called sedentary",
+            "windows": "Windows",
+        }
+    )
     st.dataframe(
         detail, hide_index=True,
-        column_config={"share_called_sedentary": st.column_config.NumberColumn(format="percent")},
+        column_config={"Share": st.column_config.NumberColumn(format="percent")},
     )  # fmt: skip
     st.markdown(
         "**Where this could be useful, after validation in the target setting:** sedentary "
@@ -644,7 +659,7 @@ participants, because windows from one person are not independent.
 splits one prediction into contributions from each feature. Neither shows causation.
 
 **Limitations**
-- Thirty healthy adults, six scripted activities, one phone model, worn at the waist.
+- Thirty adults, six scripted activities, one phone model, worn at the waist.
 - Results may not carry over to wrist devices, free-living behavior, older adults or patients.
 - Nine test participants give wide uncertainty about new people.
 - High accuracy here does not show clinical usefulness. Nothing was run on wearable hardware.
