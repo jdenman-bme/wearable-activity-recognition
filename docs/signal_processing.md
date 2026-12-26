@@ -74,6 +74,9 @@ $p_k = P(f_k) / \sum_j P(f_j)$ the share of power in bin $k$, leaving out 0 Hz.
 deviation. Some of these features repeat each other by design (`var` and `spec_energy`, for example).
 The models tolerate that, but it affects how importance should be read.
 
+`dom_freq` always returns the strongest bin, even in a still window where that bin is only noise.
+It describes a rhythm only when `spec_energy` shows that there is movement.
+
 **Undefined cases.** A constant signal has no skewness, kurtosis, correlation or spectral shape.
 These return 0 when the variance is below $10^{-12}$. Windows with missing or infinite samples are
 rejected with an error.
