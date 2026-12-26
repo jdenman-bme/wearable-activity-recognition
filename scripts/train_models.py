@@ -14,6 +14,11 @@ import argparse
 import json
 import os
 import time
+import warnings
+
+# One thread per model fit. Must be set before NumPy loads, or parallel fits compete for cores.
+os.environ.setdefault("OMP_NUM_THREADS", "1")
+os.environ.setdefault("OPENBLAS_NUM_THREADS", "1")
 
 import joblib
 import pandas as pd
@@ -34,10 +39,6 @@ from wearable_har.training import (
     smallest_within_one_se,
     tune,
 )
-
-# scikit-learn 1.10 renames C in LogisticRegression; the old name works until 1.14. Worker
-# processes read this variable, so the notice is not repeated for every fit.
-os.environ.setdefault("PYTHONWARNINGS", "ignore::FutureWarning")
 
 N_FOLDS = 5
 COMPARED_MODELS = ("logistic", "random_forest", "svm")  # used for the secondary studies
@@ -177,13 +178,18 @@ def main() -> None:
     parser.add_argument("--stage", choices=["all", *STAGES], default="all")
     parser.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 2) - 2))
     args = parser.parse_args()
+    # scikit-learn 1.10 renames C in LogisticRegression; the old name works until 1.14.
+    warnings.filterwarnings("ignore", category=FutureWarning)
     RESULTS_DIR.mkdir(exist_ok=True)
+    MODELS_DIR.mkdir(exist_ok=True)
     data = load_partition("train")
     configs = {"supplied": data.features, "extracted": extract_features(data.signals)}
-    for name, stage in STAGES.items():
-        if args.stage in ("all", name):
-            log(f"Stage: {name}")
-            stage(data, configs, args.jobs)
+    # Threads share one copy of the data and libraries; worker processes would each load their own.
+    with joblib.parallel_config(backend="threading"):
+        for name, stage in STAGES.items():
+            if args.stage in ("all", name):
+                log(f"Stage: {name}")
+                stage(data, configs, args.jobs)
 
 
 if __name__ == "__main__":
