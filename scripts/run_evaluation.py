@@ -10,7 +10,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
 import time
 
 import joblib
@@ -130,6 +129,15 @@ def summarise_dataset(train: HARPartition, test: HARPartition, _: Configs) -> No
     )
 
 
+def describe_postures(train: HARPartition, _: HARPartition, __: Configs) -> None:
+    """Median posture features for each training participant and activity."""
+    columns = ["total_acc_x_mean", "total_acc_y_mean", "total_acc_z_mean", "gyro_x_std"]
+    features = extract_features(train.signals)[columns]
+    keys = [train.participants, [ACTIVITIES[code] for code in train.labels]]
+    medians = features.groupby(keys).median().rename_axis(["participant", "activity"])
+    write_csv(medians.reset_index(), "training_posture_medians.csv")
+
+
 def evaluate_models(_: HARPartition, test: HARPartition, configs: Configs) -> None:
     y, people = test.labels, test.participants
     rows = []
@@ -189,8 +197,10 @@ def evaluate_modalities(_: HARPartition, test: HARPartition, configs: Configs) -
     write_csv(pd.concat(differences), "test_modality_differences.csv")
     write_csv(pd.concat(confusions), "test_modality_confusions.csv")
 
-    # The reduced models keep the feature count that cross-validation chose.
-    reduced = []
+
+def evaluate_reduced(_: HARPartition, test: HARPartition, configs: Configs) -> None:
+    """Score the reduced models at the feature count that cross-validation chose."""
+    y, reduced = test.labels, []
     for config, X in configs.items():
         pipeline = load_model(f"reduced_{config}")
         scores = classification_metrics(y, predict(pipeline, X))
@@ -226,12 +236,12 @@ def evaluate_sedentary(_: HARPartition, test: HARPartition, configs: Configs) ->
     write_csv(by_activity, "sedentary_by_activity.csv")
 
 
-def explain(_: HARPartition, test: HARPartition, configs: Configs, jobs: int) -> None:
+def explain(_: HARPartition, test: HARPartition, configs: Configs) -> None:
     chosen, y = final_model(), test.labels
     cv = pd.read_csv(RESULTS_DIR / "cv_models.csv")
     pipeline, X = load_model(f"{chosen['config']}_{chosen['model']}"), configs[chosen["config"]]
     write_csv(
-        feature_permutation_importance(pipeline, X, y, n_repeats=10, n_jobs=jobs),
+        feature_permutation_importance(pipeline, X, y, n_repeats=10),
         "permutation_importance.csv",
     )
     families = []
@@ -276,8 +286,10 @@ def explain(_: HARPartition, test: HARPartition, configs: Configs, jobs: int) ->
 
 STAGES = {
     "dataset": summarise_dataset,
+    "postures": describe_postures,
     "models": evaluate_models,
     "modalities": evaluate_modalities,
+    "reduced": evaluate_reduced,
     "sedentary": evaluate_sedentary,
     "explain": explain,
 }
@@ -286,14 +298,13 @@ STAGES = {
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--stage", choices=["all", *STAGES], default="all")
-    parser.add_argument("--jobs", type=int, default=max(1, (os.cpu_count() or 2) // 2))
     args = parser.parse_args()
     train, test = load_partition("train"), load_partition("test")
     configs = {"supplied": test.features, "extracted": extract_features(test.signals)}
     for name, stage in STAGES.items():
         if args.stage in ("all", name):
             started = time.time()
-            stage(train, test, configs, *([args.jobs] if name == "explain" else []))
+            stage(train, test, configs)
             print(f"{name}: {time.time() - started:.0f} s", flush=True)
 
 

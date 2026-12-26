@@ -1,9 +1,11 @@
 import numpy as np
 import pandas as pd
 import pytest
+from sklearn.svm import SVC
 
 from wearable_har.explainability import (
     family_permutation_importance,
+    fast_predictor,
     feature_family,
     shap_array,
     tree_shap,
@@ -139,3 +141,12 @@ def test_family_importance_finds_the_informative_signal(synthetic_data):
         "gyro_mag",
     }
     assert table["importance_mean"].max() > 0
+
+
+def test_fast_linear_svm_matches_scikit_learn(synthetic_data):
+    X, y, _ = synthetic_data
+    noisy = X.to_numpy() + np.random.default_rng(0).normal(0, X.std().to_numpy(), X.shape)
+    model = SVC(kernel="linear", C=0.1).fit(noisy[::2], y[::2])
+    predicted = model.predict(noisy)
+    assert (predicted != y).any()  # hard enough for the votes to disagree sometimes
+    np.testing.assert_array_equal(fast_predictor(model)(noisy), predicted)

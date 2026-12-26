@@ -93,7 +93,7 @@ def result_figures() -> None:
             importance["feature"],
             importance["importance_mean"],
             importance["importance_std"],
-            "Permutation importance of the final model, one feature at a time",
+            "Shuffling one feature at a time (final model)",
             "Drop in held-out macro F1 (mean ± SD over 10 shuffles)",
         ),
         "12_permutation_importance",

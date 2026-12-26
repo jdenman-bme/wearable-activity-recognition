@@ -134,10 +134,10 @@ def signals_by_activity(windows: dict[int, np.ndarray], sensor: str, person: int
 
 
 def time_and_frequency(windows: dict[int, np.ndarray], person: int) -> Figure:
-    """Body acceleration magnitude in time and frequency for three activities."""
+    """Total acceleration magnitude in time and frequency for three activities."""
     fig, axes = plt.subplots(3, 2, figsize=(7.5, 5.4), sharex="col", sharey="col")
     for row, (code, window) in zip(axes, windows.items(), strict=True):
-        magnitude = sensor_magnitude(window, "body_acc")
+        magnitude = sensor_magnitude(window, "total_acc")
         frequencies, density = power_spectrum(magnitude)
         row[0].plot(TIME, magnitude, color=NAVY)
         row[0].set(title=ACTIVITIES[code], ylabel="|a| (g)")
@@ -149,14 +149,13 @@ def time_and_frequency(windows: dict[int, np.ndarray], person: int) -> Figure:
             row[1].annotate(
                 f"peak {frequencies[peak]:.1f} Hz",
                 (frequencies[peak], density[peak]),
-                xytext=(8, 0),
+                xytext=(7, 5),
                 textcoords="offset points",
-                va="center",
             )
     axes[-1, 0].set_xlabel("Time (s)")
     axes[-1, 1].set_xlabel("Frequency (Hz), bins 0.39 Hz apart")
     fig.suptitle(
-        f"Body acceleration magnitude in time and frequency (participant {person})",
+        f"Total acceleration magnitude in time and frequency (participant {person})",
         x=0.01,
         ha="left",
         fontsize=10,
@@ -231,6 +230,11 @@ def cv_comparison(table: pd.DataFrame, folds: pd.DataFrame) -> Figure:
     return fig
 
 
+def share_label(share: float) -> str:
+    """Whole percent, but never round an imperfect row up to 100%."""
+    return f"{share:.1%}" if 0.995 <= share < 1 else f"{share:.0%}"
+
+
 def _draw_confusion(ax, matrix: np.ndarray, show_y: bool = True) -> None:
     share = matrix / matrix.sum(axis=1, keepdims=True)
     ax.imshow(share, cmap=SEQUENTIAL, vmin=0, vmax=1)
@@ -239,7 +243,9 @@ def _draw_confusion(ax, matrix: np.ndarray, show_y: bool = True) -> None:
             ax.text(
                 j,
                 i,
-                f"{matrix[i, j]}\n{share[i, j]:.0%}" if share[i, j] >= 0.01 else matrix[i, j],
+                f"{matrix[i, j]}\n{share_label(share[i, j])}"
+                if share[i, j] >= 0.01
+                else matrix[i, j],
                 ha="center",
                 va="center",
                 fontsize=7,
@@ -259,7 +265,7 @@ def confusion_figure(confusion: pd.DataFrame, title: str) -> Figure:
 
 
 def modality_confusions(table: pd.DataFrame, config: str) -> Figure:
-    fig, axes = plt.subplots(1, 3, figsize=(10, 3.9))
+    fig, axes = plt.subplots(1, 3, figsize=(10, 4.7))
     for i, (ax, (modality, label)) in enumerate(zip(axes, MODALITY_LABELS.items(), strict=True)):
         part = table[(table["config"] == config) & (table["modality"] == modality)]
         _draw_confusion(ax, part[ACTIVITY_NAMES].to_numpy(), show_y=i == 0)
