@@ -29,7 +29,7 @@ MODELS = {
         "Logistic regression",
         LogisticRegression(max_iter=3000, random_state=SEED),
         True,
-        {"model__C": [0.001, 0.01, 0.1, 1.0]},
+        {"model__C": [0.01, 0.1, 1.0, 10.0]},
     ),
     "knn": ModelSpec(
         "K-nearest neighbors",

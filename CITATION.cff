@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it, and cite the dataset separately."
+title: "Human Activity Recognition Using Wearable Sensor Data"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Denman
+    given-names: Juliet
+    affiliation: "University of Massachusetts Amherst"
+repository-code: "https://github.com/jdenman-bme/wearable-activity-recognition"
+references:
+  - type: data
+    title: "Human Activity Recognition Using Smartphones"
+    year: 2013
+    doi: 10.24432/C54S4K
+    publisher:
+      name: "UCI Machine Learning Repository"
+    authors:
+      - family-names: Reyes-Ortiz
+        given-names: Jorge
+      - family-names: Anguita
+        given-names: Davide
+      - family-names: Ghio
+        given-names: Alessandro
+      - family-names: Oneto
+        given-names: Luca
+      - family-names: Parra
+        given-names: Xavier
